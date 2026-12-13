@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منحتي · دليل المنح الدراسية للطلبة المصريين والعرب</title>
+<meta name="description" content="منحتي (minhaty) دليل عربي للمنح الدراسية للطلبة المصريين والعرب في أوروبا وأمريكا وآسيا، كل منحة متأكدة من صفحة الجهة المانحة.">
+<meta property="og:site_name" content="منحتي">
+<meta property="og:title" content="منحتي · دليل المنح الدراسية للطلبة المصريين والعرب">
+<meta name="application-name" content="Min7ty">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="index.html">
+      <svg class="mark" viewBox="0 0 512 512" aria-hidden="true"><rect x="86" y="86" width="340" height="340" rx="82" fill="none" stroke="currentColor" stroke-width="46"/><path d="M354 200H206M354 268H206" stroke="currentColor" stroke-width="46" stroke-linecap="round"/><path d="M354 336H262" stroke="#0D6B4F" stroke-width="46" stroke-linecap="round"/></svg>
+
+      <span class="brand-text"><b>منحتي</b><i>دليل المنح للطلبة المصريين والعرب</i></span>
+    </a>
+    <nav class="head-links">
+      <a href="index.html">كل المنح</a>
+      <a href="index.html?deadline=now">مفتوح الآن</a>
+      <a href="index.html?level=bachelor">لخريجي الثانوية</a>
+      <a href="help.html">إزاي نساعدك</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker">دليل تحقّق مباشر · آخر تحديث 13 ديسمبر 2026</p>
+    <h1>منح حقيقية للطلبة المصريين والعرب</h1>
+    <p class="lede">كل منحة هنا اتفتحت لها صفحة الجهة المانحة نفسها واتأكدت منها: المرحلة، التغطية، الشروط، وآخر ميعاد بدورته. ومكتوب مع كل واحدة اللغة المطلوبة والشهادة اللي محتاجها، لأن دي أكتر حاجة بتوقف الناس. بدأنا بألمانيا وإيطاليا، وبنضيف دول تانية بنفس الطريقة.</p>
+    <p class="statline">
+      <span class="seg"><b>62</b> منحة موثّقة</span>
+      <span class="seg"><b>33</b> منها للبكالوريوس</span>
+      <span class="seg"><b>15</b> مفتوحة للتقديم الآن</span>
+      <span class="seg"><b>14</b> بتفتح قريب</span>
+      <span class="seg"><b>15</b> ألمانيا</span>
+      <span class="seg"><b>26</b> إيطاليا</span>
+    </p>
+  </section>
+
+  <section class="filters" aria-label="فلترة المنح">
+    <div class="search-row">
+      <label class="search">
+        <span class="sr">ابحث</span>
+        <input id="q" type="search" placeholder="ابحث باسم المنحة أو الجهة المانحة…" autocomplete="off">
+      </label>
+      <select id="sort" aria-label="ترتيب النتائج">
+        <option value="deadline">الأقرب ميعاد أولاً</option>
+        <option value="status">المفتوح أولاً</option>
+        <option value="country">حسب الدولة</option>
+      </select>
+    </div>
+
+    <div class="select-row">
+      <label>الدولة
+        <select id="country"><option value="all">كل الدول (15 دول)</option><option value="it">إيطاليا (26)</option><option value="de">ألمانيا (15)</option><option value="uk">بريطانيا (5)</option><option value="us">الولايات المتحدة (3)</option><option value="ae">الإمارات (2)</option><option value="ca">كندا (2)</option><option value="eu">أوروبا (برامج مشتركة) (1)</option><option value="cn">الصين (1)</option><option value="jp">اليابان (1)</option><option value="tr">تركيا (1)</option><option value="fr">فرنسا (1)</option><option value="qa">قطر (1)</option><option value="kr">كوريا الجنوبية (1)</option><option value="hu">هنغاريا (1)</option><option value="nl">هولندا (1)</option></select>
+      </label>
+      <label>المرحلة
+        <select id="level">
+          <option value="all">كل المراحل</option>
+          <option value="bachelor">بكالوريوس</option>
+          <option value="master">ماجستير</option>
+          <option value="phd">دكتوراه</option>
+          <option value="prep">سنة تحضيرية</option>
+          <option value="course">كورس / تدريب</option>
+        </select>
+      </label>
+      <label>المجال
+        <select id="field">
+          <option value="all">كل المجالات</option>
+          <option value="engineering">هندسة</option>
+          <option value="tech">تقنية وحاسبات</option>
+          <option value="science">علوم</option>
+          <option value="health">طب وصحة</option>
+          <option value="business">اقتصاد وإدارة</option>
+          <option value="policy">سياسات وعلوم اجتماعية</option>
+          <option value="law">قانون</option>
+          <option value="design">تصميم وعمارة</option>
+          <option value="language">لغة وثقافة</option>
+        </select>
+      </label>
+      <label>حالة الميعاد
+        <select id="deadline">
+          <option value="all">الكل</option>
+          <option value="now">مفتوح للتقديم</option>
+          <option value="month">يقفل خلال 30 يوم</option>
+          <option value="soon">يفتح قريب</option>
+          <option value="closed">مقفول / استنى الدورة الجاية</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <div class="result-bar">
+    <p id="count" class="count"></p>
+    <button id="reset" class="reset" hidden>امسح الفلاتر</button>
+  </div>
+
+  <section id="grid" class="grid">
+<article class="card" data-id="polimi-merit">
+  <a class="card-hit" href="scholarship/polimi-merit.html" aria-label="منح التفوق الدولية - بوليتكنيك ميلانو"></a>
+  <div class="card-top">
+    <span class="badge b-open">مفتوح الآن</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منح التفوق الدولية - بوليتكنيك ميلانو</h3>
+  <p class="card-en" dir="ltr">Politecnico di Milano - Merit-Based International Scholarships a.y. 2027/28</p>
+  <p class="card-sum">منح تفوق لماجستير الهندسة والتصميم في ميلانو، والتقديم بيقفل خلال أيام.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>هندسة · تصميم وعمارة</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-open">يقفل بعد يومين</span>
+  </div>
+</article>
+<article class="card" data-id="eiffel">
+  <a class="card-hit" href="scholarship/eiffel.html" aria-label="منحة إيفل الفرنسية للتميّز"></a>
+  <div class="card-top">
+    <span class="badge b-open">مفتوح الآن</span>
+    <span class="flag">فرنسا</span>
+  </div>
+  <h3 class="card-title">منحة إيفل الفرنسية للتميّز</h3>
+  <p class="card-en" dir="ltr">France Excellence Eiffel scholarship program</p>
+  <p class="card-sum">منحة فرنسية للماجستير والدكتوراه، والتقديم بيتم عن طريق جامعة فرنسية.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>فرنسي/إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-open">يقفل بعد 24 يوم</span>
+  </div>
+</article>
+<article class="card" data-id="gates-cambridge">
+  <a class="card-hit" href="scholarship/gates-cambridge.html" aria-label="منحة جيتس كامبريدج"></a>
+  <div class="card-top">
+    <span class="badge b-open">مفتوح الآن</span>
+    <span class="flag">بريطانيا</span>
+  </div>
+  <h3 class="card-title">منحة جيتس كامبريدج</h3>
+  <p class="card-en" dir="ltr">Gates Cambridge Scholarships</p>
+  <p class="card-sum">منحة كاملة للدراسات العليا في كامبريدج، باختيار على التفوق والقيادة الاجتماعية.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-open">غالبًا 8 ديسمبر أو 6 يناير حسب الكورس</span>
+  </div>
+</article>
+<article class="card" data-id="hertie-school">
+  <a class="card-hit" href="scholarship/hertie-school.html" aria-label="منح كلية هيرتي للسياسات العامة"></a>
+  <div class="card-top">
+    <span class="badge b-open">مفتوح الآن</span>
+    <span class="flag">ألمانيا</span>
+  </div>
+  <h3 class="card-title">منح كلية هيرتي للسياسات العامة</h3>
+  <p class="card-en" dir="ltr">Hertie School, Berlin - Full and partial scholarships</p>
+  <p class="card-sum">ماجستير سياسات وإدارة وبيانات في برلين، منح كاملة وجزئية بتتفتح بعد القبول.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>سياسات وعلوم اجتماعية · اقتصاد وإدارة</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-open">آخر ميعاد 15/1/2027</span>
+  </div>
+</article>
+<article class="card" data-id="hanns-seidel">
+  <a class="card-hit" href="scholarship/hanns-seidel.html" aria-label="منح مؤسسة هانس زايدل"></a>
+  <div class="card-top">
+    <span class="badge b-open">مفتوح الآن</span>
+    <span class="flag">ألمانيا</span>
+  </div>
+  <h3 class="card-title">منح مؤسسة هانس زايدل</h3>
+  <p class="card-en" dir="ltr">Hanns-Seidel-Stiftung - Stipendium</p>
+  <p class="card-sum">بكالوريوس وماجستير ودكتوراه في جامعات ألمانية، والبوابة مفتوحة دلوقتي.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>ألماني</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-open">آخر ميعاد 15/1/2027</span>
+  </div>
+</article>
+<article class="card" data-id="bocconi-merit">
+  <a class="card-hit" href="scholarship/bocconi-merit.html" aria-label="منح التفوق للدراسات العليا - بوكوني"></a>
+  <div class="card-top">
+    <span class="badge b-open">مفتوح الآن</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منح التفوق للدراسات العليا - بوكوني</h3>
+  <p class="card-en" dir="ltr">Bocconi University - Graduate Merit Awards a.y. 2027-28</p>
+  <p class="card-sum">إعفاء كامل أو جزئي من مصاريف الماجستير، تلقائي مع ملف القبول.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>اقتصاد وإدارة</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-open">آخر ميعاد 26/1/2027</span>
+  </div>
+</article>
+<article class="card" data-id="khalifa-tiers">
+  <a class="card-hit" href="scholarship/khalifa-tiers.html" aria-label="منح جامعة خليفة للطلبة الدوليين"></a>
+  <div class="card-top">
+    <span class="badge b-open">مفتوح الآن</span>
+    <span class="flag">الإمارات</span>
+  </div>
+  <h3 class="card-title">منح جامعة خليفة للطلبة الدوليين</h3>
+  <p class="card-en" dir="ltr">Khalifa University Undergraduate Scholarships for International Students</p>
+  <p class="card-sum">منحة بتتقرر مع القبول نفسه: المستوى الأول بيغطي الرسوم كاملة، والمستويات التانية إعفاء جزئي.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس</dd></div>
+    <div><dt>المجال</dt><dd>هندسة · تقنية وحاسبات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-open">آخر ميعاد 1/2/2027</span>
+  </div>
+</article>
+<article class="card" data-id="csc-china">
+  <a class="card-hit" href="scholarship/csc-china.html" aria-label="منحة الحكومة الصينية CSC"></a>
+  <div class="card-top">
+    <span class="badge b-open">مفتوح الآن</span>
+    <span class="flag">الصين</span>
+  </div>
+  <h3 class="card-title">منحة الحكومة الصينية CSC</h3>
+  <p class="card-en" dir="ltr">Chinese Government Scholarship (CSC)</p>
+  <p class="card-sum">منحة صينية كاملة للبكالوريوس والماجستير والدكتوراه، والتقديم أونلاين.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>صيني/إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-open">آخر ميعاد 14/2/2027</span>
+  </div>
+</article>
+<article class="card" data-id="bristol-think-big">
+  <a class="card-hit" href="scholarship/bristol-think-big.html" aria-label="منح Think Big للبكالوريوس - جامعة بريستول"></a>
+  <div class="card-top">
+    <span class="badge b-open">مفتوح الآن</span>
+    <span class="flag">بريطانيا</span>
+  </div>
+  <h3 class="card-title">منح Think Big للبكالوريوس - جامعة بريستول</h3>
+  <p class="card-en" dir="ltr">Think Big Undergraduate Scholarships - University of Bristol</p>
+  <p class="card-sum">خصم كبير من رسوم البكالوريوس لمدة 4 سنين للطلبة الدوليين في جامعة بريستول.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-open">آخر ميعاد 19/3/2027</span>
+  </div>
+</article>
+<article class="card" data-id="aus-president">
+  <a class="card-hit" href="scholarship/aus-president.html" aria-label="منحة رئيس الجامعة - الجامعة الأمريكية بالشارقة"></a>
+  <div class="card-top">
+    <span class="badge b-open">مفتوح الآن</span>
+    <span class="flag">الإمارات</span>
+  </div>
+  <h3 class="card-title">منحة رئيس الجامعة - الجامعة الأمريكية بالشارقة</h3>
+  <p class="card-en" dir="ltr">President&#x27;s Scholarship - American University of Sharjah</p>
+  <p class="card-sum">منحة كاملة للطلبة اللي خلصوا ثانوية بره الإمارات: رسوم وسكن وتذاكر وتأمين ودعم شهري.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-open">آخر ميعاد 1/4/2027</span>
+  </div>
+</article>
+<article class="card" data-id="sheffield-ius-2027">
+  <a class="card-hit" href="scholarship/sheffield-ius-2027.html" aria-label="منحة الطلبة الدوليين للبكالوريوس - جامعة شيفيلد"></a>
+  <div class="card-top">
+    <span class="badge b-open">مفتوح الآن</span>
+    <span class="flag">بريطانيا</span>
+  </div>
+  <h3 class="card-title">منحة الطلبة الدوليين للبكالوريوس - جامعة شيفيلد</h3>
+  <p class="card-en" dir="ltr">International Undergraduate Scholarship 2027 - University of Sheffield</p>
+  <p class="card-sum">خصم سنوي من الرسوم بيتاخد تلقائي للطلبة الدوليين، من غير طلب منحة منفصل.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-open">آخر ميعاد 2/6/2027</span>
+  </div>
+</article>
+<article class="card" data-id="cattolica-ucsc">
+  <a class="card-hit" href="scholarship/cattolica-ucsc.html" aria-label="منح الجامعة الكاثوليكية الدولية"></a>
+  <div class="card-top">
+    <span class="badge b-open">مفتوح الآن</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منح الجامعة الكاثوليكية الدولية</h3>
+  <p class="card-en" dir="ltr">Università Cattolica del Sacro Cuore - UCSC International Scholarship 2027/28</p>
+  <p class="card-sum">7 منح بقيمة 3,000 يورو لكل منحة، لبكالوريوس وماجستير في الجامعة الكاثوليكية.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي/إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-open">آخر ميعاد 23/6/2027</span>
+  </div>
+</article>
+<article class="card" data-id="germany-public-unis">
+  <a class="card-hit" href="scholarship/germany-public-unis.html" aria-label="الجامعات الحكومية الألمانية - من غير مصاريف دراسة"></a>
+  <div class="card-top">
+    <span class="badge b-open">مفتوح الآن</span>
+    <span class="flag">ألمانيا</span>
+  </div>
+  <h3 class="card-title">الجامعات الحكومية الألمانية - من غير مصاريف دراسة</h3>
+  <p class="card-en" dir="ltr">German public universities - tuition-free study</p>
+  <p class="card-sum">أغلب الجامعات الحكومية الألمانية من غير مصاريف دراسة، بس محتاجة شهادة معترف بيها ولغة.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>ألماني</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-open">مواعيد التقديم للفصل الشتوي 15 يوليو</span>
+  </div>
+</article>
+<article class="card" data-id="erasmus-mundus">
+  <a class="card-hit" href="scholarship/erasmus-mundus.html" aria-label="إيراسموس موندوس - ماجستير مشترك"></a>
+  <div class="card-top">
+    <span class="badge b-open">مفتوح الآن</span>
+    <span class="flag">أوروبا (برامج مشتركة)</span>
+  </div>
+  <h3 class="card-title">إيراسموس موندوس - ماجستير مشترك</h3>
+  <p class="card-en" dir="ltr">Erasmus Mundus Joint Masters</p>
+  <p class="card-sum">ماجستير مشترك بين جامعات في أكتر من بلد أوروبي، وفيه منح للطلبة المختارين.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي/لغات</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-open">لكل برنامج ميعاده — أغلبها بين أكتوبر ويناير</span>
+  </div>
+</article>
+<article class="card" data-id="nl-scholarship">
+  <a class="card-hit" href="scholarship/nl-scholarship.html" aria-label="منحة هولندا NL"></a>
+  <div class="card-top">
+    <span class="badge b-open">مفتوح الآن</span>
+    <span class="flag">هولندا</span>
+  </div>
+  <h3 class="card-title">منحة هولندا NL</h3>
+  <p class="card-en" dir="ltr">NL Scholarship (formerly Holland Scholarship)</p>
+  <p class="card-sum">5,000 يورو للسنة الأولى، لبكالوريوس أو ماجستير في جامعات هولندية مشاركة.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي/هولندي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-open">مفتوح لدورة 2027/2028 — الموعد النهائي حسب الجامعة</span>
+  </div>
+</article>
+<article class="card" data-id="heinrich-boell">
+  <a class="card-hit" href="scholarship/heinrich-boell.html" aria-label="منح مؤسسة هاينريش بول"></a>
+  <div class="card-top">
+    <span class="badge b-soon">يفتح قريب</span>
+    <span class="flag">ألمانيا</span>
+  </div>
+  <h3 class="card-title">منح مؤسسة هاينريش بول</h3>
+  <p class="card-en" dir="ltr">Heinrich-Böll-Stiftung - Scholarships for Graduates and PhD students</p>
+  <p class="card-sum">ماجستير ودكتوراه في جامعات ألمانية، والأولوية لدول قائمة DAC ومنها مصر.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>ألماني</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-soon">يفتح 15 يناير 2027</span>
+  </div>
+</article>
+<article class="card" data-id="luiss-25">
+  <a class="card-hit" href="scholarship/luiss-25.html" aria-label="25 منحة ماجستير للطلبة الدوليين - لوييس"></a>
+  <div class="card-top">
+    <span class="badge b-soon">يفتح قريب</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">25 منحة ماجستير للطلبة الدوليين - لوييس</h3>
+  <p class="card-en" dir="ltr">Luiss Guido Carli - 25 Scholarships for International Students, a.y. 2027/2028</p>
+  <p class="card-sum">25 منحة ماجستير للطلبة الدوليين في لوييس روما، عن طريق اختبار القبول.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>اقتصاد وإدارة · قانون</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-soon">يفتح 28 يناير 2027</span>
+  </div>
+</article>
+<article class="card" data-id="friedrich-naumann">
+  <a class="card-hit" href="scholarship/friedrich-naumann.html" aria-label="منح مؤسسة فريدريش ناومان للحرية"></a>
+  <div class="card-top">
+    <span class="badge b-soon">يفتح قريب</span>
+    <span class="flag">ألمانيا</span>
+  </div>
+  <h3 class="card-title">منح مؤسسة فريدريش ناومان للحرية</h3>
+  <p class="card-en" dir="ltr">Friedrich-Naumann-Stiftung für die Freiheit - Scholarships</p>
+  <p class="card-sum">منح الحرية للبكالوريوس والماجستير والدكتوراه، فترتين تقديم في السنة.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>ألماني</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-soon">يفتح 1 أبريل 2027</span>
+  </div>
+</article>
+<article class="card" data-id="friedrich-ebert">
+  <a class="card-hit" href="scholarship/friedrich-ebert.html" aria-label="منح مؤسسة فريدريش إيبرت"></a>
+  <div class="card-top">
+    <span class="badge b-soon">يفتح قريب</span>
+    <span class="flag">ألمانيا</span>
+  </div>
+  <h3 class="card-title">منح مؤسسة فريدريش إيبرت</h3>
+  <p class="card-en" dir="ltr">Friedrich-Ebert-Stiftung - Scholarship for international students</p>
+  <p class="card-sum">بكالوريوس وماجستير في كل التخصصات، بألماني B2 على الأقل وبدون شرط شهادة.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>ألماني</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-soon">الدورة الجاية 31 مايو 2027</span>
+  </div>
+</article>
+<article class="card" data-id="konrad-adenauer">
+  <a class="card-hit" href="scholarship/konrad-adenauer.html" aria-label="منح مؤسسة كونراد أديناور للطلبة الدوليين"></a>
+  <div class="card-top">
+    <span class="badge b-soon">يفتح قريب</span>
+    <span class="flag">ألمانيا</span>
+  </div>
+  <h3 class="card-title">منح مؤسسة كونراد أديناور للطلبة الدوليين</h3>
+  <p class="card-en" dir="ltr">Konrad-Adenauer-Stiftung - International Students and Doctoral Candidates</p>
+  <p class="card-sum">منح الطلبة الدوليين في الجامعات الألمانية، والميعاد السنوي في يوليو.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>ألماني</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-soon">الميعاد 15 يوليو 2027</span>
+  </div>
+</article>
+<article class="card" data-id="invest-your-talent">
+  <a class="card-hit" href="scholarship/invest-your-talent.html" aria-label="Invest Your Talent in Italy"></a>
+  <div class="card-top">
+    <span class="badge b-soon">يفتح قريب</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">Invest Your Talent in Italy</h3>
+  <p class="card-en" dir="ltr">MAECI + Italian universities - Invest Your Talent in Italy</p>
+  <p class="card-sum">منحة شهرية 9 شهور + إعفاء مصاريف + تدريب في شركة، للاقتصاد والهندسة.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>اقتصاد وإدارة · هندسة</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-soon">2027/28 لسه ما فتحتش</span>
+  </div>
+</article>
+<article class="card" data-id="studienkolleg">
+  <a class="card-hit" href="scholarship/studienkolleg.html" aria-label="الستودينكوليج - سنة تحضير للجامعة الألمانية"></a>
+  <div class="card-top">
+    <span class="badge b-soon">يفتح قريب</span>
+    <span class="flag">ألمانيا</span>
+  </div>
+  <h3 class="card-title">الستودينكوليج - سنة تحضير للجامعة الألمانية</h3>
+  <p class="card-en" dir="ltr">Studienkolleg and Feststellungsprüfung</p>
+  <p class="card-sum">سنة تحضير بألماني ومواد التخصص، بتنتهي باختبار بيديك دخول الجامعة الألمانية.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>سنة تحضيرية</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>ألماني</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-soon">المواعيد على موقع كل ستودينكوليج</span>
+  </div>
+</article>
+<article class="card" data-id="studienkolleg-egypt">
+  <a class="card-hit" href="scholarship/studienkolleg-egypt.html" aria-label="الستودينكوليج في مصر - القاهرة"></a>
+  <div class="card-top">
+    <span class="badge b-soon">يفتح قريب</span>
+    <span class="flag">ألمانيا</span>
+  </div>
+  <h3 class="card-title">الستودينكوليج في مصر - القاهرة</h3>
+  <p class="card-en" dir="ltr">Studienkolleg Ägypten (Goethe-Institut Cairo)</p>
+  <p class="card-sum">سنة تحضير ألمانية في القاهرة تنتهي باختبار Feststellungsprüfung، بدخول ألماني B1 بدل B2.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>سنة تحضيرية</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>ألماني</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-soon">المواعيد على صفحة المعهد</span>
+  </div>
+</article>
+<article class="card" data-id="padova-foundation-year">
+  <a class="card-hit" href="scholarship/padova-foundation-year.html" aria-label="السنة التحضيرية - جامعة بادوفا"></a>
+  <div class="card-top">
+    <span class="badge b-soon">يفتح قريب</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">السنة التحضيرية - جامعة بادوفا</h3>
+  <p class="card-en" dir="ltr">University of Padova - Foundation Year</p>
+  <p class="card-sum">سنة تحضير بإيطالي ومواد تخصص، لخريجي الثانوية اللي عايزين يبدأوا بكالوريوس في إيطاليا.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>سنة تحضيرية</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي + إيطالي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-soon">التقديم بيتفتح قبل سبتمبر</span>
+  </div>
+</article>
+<article class="card" data-id="turkiye-burslari">
+  <a class="card-hit" href="scholarship/turkiye-burslari.html" aria-label="المنح التركية الحكومية (Türkiye Bursları)"></a>
+  <div class="card-top">
+    <span class="badge b-soon">يفتح قريب</span>
+    <span class="flag">تركيا</span>
+  </div>
+  <h3 class="card-title">المنح التركية الحكومية <bdi dir="ltr">(Türkiye Bursları)</bdi></h3>
+  <p class="card-en" dir="ltr">Türkiye Bursları - Türkiye Scholarships</p>
+  <p class="card-sum">منحة حكومية كاملة للبكالوريوس والماجستير والدكتوراه في جامعات تركيا، وبتشمل وضعك في الجامعة مش فلوس بس.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>تركي/إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-soon">يفتح 10 يناير 2027 (الفترة السنوية 10 يناير – 20 فبراير)</span>
+  </div>
+</article>
+<article class="card" data-id="unito-talents4">
+  <a class="card-hit" href="scholarship/unito-talents4.html" aria-label="منح Talents 4 UniTo - جامعة تورينو"></a>
+  <div class="card-top">
+    <span class="badge b-soon">يفتح قريب</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منح Talents 4 UniTo - جامعة تورينو</h3>
+  <p class="card-en" dir="ltr">University of Turin - Talents 4 UniTo</p>
+  <p class="card-sum">40 منحة لمدة سنتين لأول سنة ماجستير إنجليزي في تورينو.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-soon">متوقع ديسمبر 2026 - يناير 2027</span>
+  </div>
+</article>
+<article class="card" data-id="maeci">
+  <a class="card-hit" href="scholarship/maeci.html" aria-label="منح الحكومة الإيطالية للطلبة الأجانب"></a>
+  <div class="card-top">
+    <span class="badge b-soon">يفتح قريب</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منح الحكومة الإيطالية للطلبة الأجانب</h3>
+  <p class="card-en" dir="ltr">MAECI - Italian Government Scholarships for Foreign Students</p>
+  <p class="card-sum">منح الحكومة الإيطالية للماجستير والدكتوراه وكورسات اللغة، ومصر ضمن الدول المؤهلة.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير · دكتوراه · كورس / تدريب</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي/إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-soon">دورة 2027/28 لسه ما اتنشرتش</span>
+  </div>
+</article>
+<article class="card" data-id="stipendium-hungaricum">
+  <a class="card-hit" href="scholarship/stipendium-hungaricum.html" aria-label="منحة الحكومة الهنغارية (Stipendium Hungaricum)"></a>
+  <div class="card-top">
+    <span class="badge b-soon">يفتح قريب</span>
+    <span class="flag">هنغاريا</span>
+  </div>
+  <h3 class="card-title">منحة الحكومة الهنغارية <bdi dir="ltr">(Stipendium Hungaricum)</bdi></h3>
+  <p class="card-en" dir="ltr">Stipendium Hungaricum Scholarship</p>
+  <p class="card-sum">منحة حكومية هنغارية للبكالوريوس والماجستير والدكتوراه، ومصر من الدول الشريكة فيها رسميًا.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي/هنغاري</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-soon">دورة 2027/28 هتفتح قريبًا، وميعاد القفل لسه مش منشور</span>
+  </div>
+</article>
+<article class="card" data-id="qatar-university-international">
+  <a class="card-hit" href="scholarship/qatar-university-international.html" aria-label="منحة الطلبة الدوليين - جامعة قطر"></a>
+  <div class="card-top">
+    <span class="badge b-soon">يفتح قريب</span>
+    <span class="flag">قطر</span>
+  </div>
+  <h3 class="card-title">منحة الطلبة الدوليين - جامعة قطر</h3>
+  <p class="card-en" dir="ltr">Qatar University International Students Scholarship</p>
+  <p class="card-sum">منحة كاملة للطلبة الدوليين في جامعة قطر: رسوم وسكن وتذاكر وراتب شهري وتصريح إقامة.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي/عربي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-soon">مواعيد الطلبة الدوليين لدورة 2027 لسه ما اتحددتش على الموقع</span>
+  </div>
+</article>
+<article class="card" data-id="sapienza-foundation-year">
+  <a class="card-hit" href="scholarship/sapienza-foundation-year.html" aria-label="السنة التحضيرية - جامعة سابينزا روما"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">السنة التحضيرية - جامعة سابينزا روما</h3>
+  <p class="card-en" dir="ltr">Sapienza University of Rome - Foundation Year</p>
+  <p class="card-sum">سنة تحضير بالإنجليزي والإيطالي بتخليك تدخل بكالوريوس سابينزا من غير اختبار لغة إيطالي.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>سنة تحضيرية</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي + إيطالي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">دورة 2027/28 متوقعة ربيع 2027</span>
+  </div>
+</article>
+<article class="card" data-id="daad-doctoral-programmes">
+  <a class="card-hit" href="scholarship/daad-doctoral-programmes.html" aria-label="برامج الدكتوراه في ألمانيا"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">ألمانيا</span>
+  </div>
+  <h3 class="card-title">برامج الدكتوراه في ألمانيا</h3>
+  <p class="card-en" dir="ltr">DAAD - Doctoral Programmes in Germany</p>
+  <p class="card-sum">دكتوراه كاملة في ألمانيا بتمويل DAAD، بداية التمويل أكتوبر 2027.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>ألماني/إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">التالي 31 أغسطس 2027</span>
+  </div>
+</article>
+<article class="card" data-id="ubc-international-scholars">
+  <a class="card-hit" href="scholarship/ubc-international-scholars.html" aria-label="برنامج المنح الدولية - جامعة بريتش كولومبيا (UBC)"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">كندا</span>
+  </div>
+  <h3 class="card-title">برنامج المنح الدولية - جامعة بريتش كولومبيا <bdi dir="ltr">(UBC)</bdi></h3>
+  <p class="card-en" dir="ltr">UBC International Scholars Program</p>
+  <p class="card-sum">منح على أساس الاحتياج والتفوق مع بعض، بتغطي من جزء من التكاليف لحد الدراسة والمعيشة كاملة، وفيها 4 مسارات.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">دورة سبتمبر 2027 قفلت 2 ديسمبر 2026</span>
+  </div>
+</article>
+<article class="card" data-id="daad-cotutelle">
+  <a class="card-hit" href="scholarship/daad-cotutelle.html" aria-label="دكتوراه بإشراف مشترك بين جامعتك وجامعة ألمانية"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">ألمانيا</span>
+  </div>
+  <h3 class="card-title">دكتوراه بإشراف مشترك بين جامعتك وجامعة ألمانية</h3>
+  <p class="card-en" dir="ltr">DAAD - Bi-nationally Supervised Doctoral Degrees / Cotutelle</p>
+  <p class="card-sum">تمويل بحث دكتوراه بإشراف مشترك (Cotutelle) بين جامعتك وجامعة ألمانية.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>ألماني/إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">التالي 31 أغسطس 2027</span>
+  </div>
+</article>
+<article class="card" data-id="berea-college">
+  <a class="card-hit" href="scholarship/berea-college.html" aria-label="كلية بيريا - دراسة كاملة من غير مصاريف"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">الولايات المتحدة</span>
+  </div>
+  <h3 class="card-title">كلية بيريا - دراسة كاملة من غير مصاريف</h3>
+  <p class="card-en" dir="ltr">Berea College - No-Tuition College</p>
+  <p class="card-sum">كلية أمريكية بتغطي الرسوم والسكن والأكل لكل الطلبة المقبولين، ومنهم الطلبة الدوليين، والقبول تنافسي جدًا.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">دورة خريف 2027 قفلت 30 نوفمبر 2026</span>
+  </div>
+</article>
+<article class="card" data-id="cafoscari-college">
+  <a class="card-hit" href="scholarship/cafoscari-college.html" aria-label="كلية كا فوسكاري الدولية - البندقية"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">كلية كا فوسكاري الدولية - البندقية</h3>
+  <p class="card-en" dir="ltr">Ca&#x27; Foscari International College (honours programme)</p>
+  <p class="card-sum">مصاريف مخفّضة لـ1,000 يورو (بكالوريوس) أو 1,500 (ماجستير) + سكن 10 شهور في البندقية.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي/إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">الإعلان بينزل في الربيع</span>
+  </div>
+</article>
+<article class="card" data-id="daad-summer-courses">
+  <a class="card-hit" href="scholarship/daad-summer-courses.html" aria-label="كورسات اللغة الألمانية الصيفية"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">ألمانيا</span>
+  </div>
+  <h3 class="card-title">كورسات اللغة الألمانية الصيفية</h3>
+  <p class="card-en" dir="ltr">DAAD - University Summer Courses in Germany</p>
+  <p class="card-sum">كورس لغة ألمانية صيفي في جامعة ألمانية، منحة جزئية للكورس والإقامة.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>كورس / تدريب</dd></div>
+    <div><dt>المجال</dt><dd>لغة وثقافة</dd></div>
+    <div><dt>اللغة</dt><dd>ألماني</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">يفتح 1 سبتمبر 2027</span>
+  </div>
+</article>
+<article class="card" data-id="unibo-talents">
+  <a class="card-hit" href="scholarship/unibo-talents.html" aria-label="منح International Talents - جامعة بولونيا"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منح International Talents - جامعة بولونيا</h3>
+  <p class="card-en" dir="ltr">University of Bologna - International Talents @Unibo</p>
+  <p class="card-sum">30 منحة بقيمة 6,500 يورو + إعفاء كامل لماجستير جامعة بولونيا.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">باندو يناير 2027</span>
+  </div>
+</article>
+<article class="card" data-id="daad-research-grants">
+  <a class="card-hit" href="scholarship/daad-research-grants.html" aria-label="منح البحث في ألمانيا (دكتوراه وما بعد الدكتوراه)"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">ألمانيا</span>
+  </div>
+  <h3 class="card-title">منح البحث في ألمانيا (دكتوراه وما بعد الدكتوراه)</h3>
+  <p class="card-en" dir="ltr">DAAD - Research Grants in Germany</p>
+  <p class="card-sum">تمويل بحث دكتوراه أو ما بعد الدكتوراه في ألمانيا من 2 لـ 12 شهر.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>ألماني/إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">التالي 31 أغسطس 2027</span>
+  </div>
+</article>
+<article class="card" data-id="unimi-excellence">
+  <a class="card-hit" href="scholarship/unimi-excellence.html" aria-label="منح التفوق - جامعة ميلانو الحكومية"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منح التفوق - جامعة ميلانو الحكومية</h3>
+  <p class="card-en" dir="ltr">Università degli Studi di Milano - Excellence Scholarships</p>
+  <p class="card-sum">منح تفوق لماجستير جامعة ميلانو الحكومية، بتتنشر عادة في مايو.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي/إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">متوقع مايو 2027</span>
+  </div>
+</article>
+<article class="card" data-id="siena-excellence">
+  <a class="card-hit" href="scholarship/siena-excellence.html" aria-label="منح التفوق الدولية - جامعة سيينا"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منح التفوق الدولية - جامعة سيينا</h3>
+  <p class="card-en" dir="ltr">University of Siena - Siena International Excellence Scholarships</p>
+  <p class="card-sum">منحة تفوق سنوية لماجستير جامعة سيينا، لطلبة دوليين مش مقيمين في إيطاليا.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي/إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">متوقع ربيع 2027</span>
+  </div>
+</article>
+<article class="card" data-id="daad-epos">
+  <a class="card-hit" href="scholarship/daad-epos.html" aria-label="منح الدراسات العليا المرتبطة بالتنمية - EPOS"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">ألمانيا</span>
+  </div>
+  <h3 class="card-title">منح الدراسات العليا المرتبطة بالتنمية - EPOS</h3>
+  <p class="card-en" dir="ltr">DAAD - Development-Related Postgraduate Courses (EPOS)</p>
+  <p class="card-sum">منحة كاملة لماجستير مرتبط بالتنمية في كورسات مختارة داخل جامعات ألمانية، وكل كورس بيحدد ميعاده.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>هندسة · اقتصاد وإدارة</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي/ألماني</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">الدورة الجاية 2028/2029</span>
+  </div>
+</article>
+<article class="card" data-id="padova-excellence">
+  <a class="card-hit" href="scholarship/padova-excellence.html" aria-label="منح بادوفا الدولية للتفوق"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منح بادوفا الدولية للتفوق</h3>
+  <p class="card-en" dir="ltr">University of Padova - Padua International Excellence Scholarship Programme</p>
+  <p class="card-sum">8,000 يورو في السنة + إعفاء كامل من المصاريف، لبكالوريوس وماجستير بالإنجليزي.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">الكول الجاي مش منشور</span>
+  </div>
+</article>
+<article class="card" data-id="unitrento">
+  <a class="card-hit" href="scholarship/unitrento.html" aria-label="منح جامعة ترينتو للطلبة من خارج الاتحاد الأوروبي"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منح جامعة ترينتو للطلبة من خارج الاتحاد الأوروبي</h3>
+  <p class="card-en" dir="ltr">UniTrento - Scholarships for international students</p>
+  <p class="card-sum">7,200 يورو في السنة وإعفاء كامل من المصاريف للطلبة من خارج الاتحاد الأوروبي.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي/إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">باندو 2027/28 لسه ما نزلش</span>
+  </div>
+</article>
+<article class="card" data-id="verona-international">
+  <a class="card-hit" href="scholarship/verona-international.html" aria-label="منح جامعة فيرونا للطلبة الدوليين"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منح جامعة فيرونا للطلبة الدوليين</h3>
+  <p class="card-en" dir="ltr">University of Verona - international scholarships and flat-fee reduction</p>
+  <p class="card-sum">منحة سنوية وإعفاء جزئي من المصاريف لماجستير جامعة فيرونا بالإنجليزي.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">متوقع ربيع 2027</span>
+  </div>
+</article>
+<article class="card" data-id="daad-helmut-schmidt">
+  <a class="card-hit" href="scholarship/daad-helmut-schmidt.html" aria-label="منح هيلموت شميدت للسياسات العامة والحكم الرشيد"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">ألمانيا</span>
+  </div>
+  <h3 class="card-title">منح هيلموت شميدت للسياسات العامة والحكم الرشيد</h3>
+  <p class="card-en" dir="ltr">DAAD - Helmut-Schmidt-Programme (PPGG)</p>
+  <p class="card-sum">ماجستير سياسات عامة وإدارة في 7 جامعات ألمانية، منحة كاملة وخبرة عملية مطلوبة.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>سياسات وعلوم اجتماعية · اقتصاد وإدارة</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي/ألماني</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">الدورة الجاية صيف 2027</span>
+  </div>
+</article>
+<article class="card" data-id="dsu-toscana">
+  <a class="card-hit" href="scholarship/dsu-toscana.html" aria-label="منحة DSU توسكانا الإقليمية - فلورنسا وبيزا وسيينا"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منحة DSU توسكانا الإقليمية - فلورنسا وبيزا وسيينا</h3>
+  <p class="card-en" dir="ltr">DSU Toscana - Regional right-to-study scholarship for foreign students</p>
+  <p class="card-sum">منحة إقليمية لجامعات توسكانا، ومستندات الدخل مترجمة ومصدقة للطلبة الأجانب.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">متوقع صيف 2027</span>
+  </div>
+</article>
+<article class="card" data-id="disco-lazio">
+  <a class="card-hit" href="scholarship/disco-lazio.html" aria-label="منحة DiSCo لاتسيو الإقليمية - روما"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منحة DiSCo لاتسيو الإقليمية - روما</h3>
+  <p class="card-en" dir="ltr">DiSCo Lazio - Regional right-to-study scholarship</p>
+  <p class="card-sum">منحة إقليمية لطلبة جامعات روما على أساس دخل الأسرة، مع سكن ووجبات.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">متوقع صيف 2027</span>
+  </div>
+</article>
+<article class="card" data-id="edisu-pavia">
+  <a class="card-hit" href="scholarship/edisu-pavia.html" aria-label="منحة EDiSU الإقليمية - جامعة بافيا (لومبارديا)"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منحة EDiSU الإقليمية - جامعة بافيا (لومبارديا)</h3>
+  <p class="card-en" dir="ltr">EDiSU Pavia - Regional right-to-study scholarship</p>
+  <p class="card-sum">منحة إقليمية + سكن ووجبات لطلبة جامعة بافيا، على أساس دخل الأسرة.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">متوقع صيف 2027</span>
+  </div>
+</article>
+<article class="card" data-id="adisu-puglia">
+  <a class="card-hit" href="scholarship/adisu-puglia.html" aria-label="منحة أديسو بوليا الإقليمية - باري"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منحة أديسو بوليا الإقليمية - باري</h3>
+  <p class="card-en" dir="ltr">ADISU Puglia - benefits and services</p>
+  <p class="card-sum">منحة إقليمية + سكن + إعانة مطاعم لطلبة جامعات بوليا.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">متوقع صيف 2027</span>
+  </div>
+</article>
+<article class="card" data-id="adisurc-campania">
+  <a class="card-hit" href="scholarship/adisurc-campania.html" aria-label="منحة أديسورك كامبانيا الإقليمية - نابولي"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منحة أديسورك كامبانيا الإقليمية - نابولي</h3>
+  <p class="card-en" dir="ltr">ADISURC Campania - scholarship, housing and mobility</p>
+  <p class="card-sum">منحة إقليمية + سكن جامعي لطلبة جامعات نابولي وكامبانيا.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">متوقع صيف 2027</span>
+  </div>
+</article>
+<article class="card" data-id="aliseo-liguria">
+  <a class="card-hit" href="scholarship/aliseo-liguria.html" aria-label="منحة أليزيو الإقليمية - جنوى وليغوريا"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منحة أليزيو الإقليمية - جنوى وليغوريا</h3>
+  <p class="card-en" dir="ltr">ALiSEO Liguria - right-to-study benefits</p>
+  <p class="card-sum">منحة إقليمية + سكن ووجبات لطلبة جامعات ليغوريا.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">متوقع صيف 2027</span>
+  </div>
+</article>
+<article class="card" data-id="ersu-palermo">
+  <a class="card-hit" href="scholarship/ersu-palermo.html" aria-label="منحة إرسو باليرمو الإقليمية - صقلية"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منحة إرسو باليرمو الإقليمية - صقلية</h3>
+  <p class="card-en" dir="ltr">ERSU Palermo - regional scholarship and services</p>
+  <p class="card-sum">منحة إقليمية + سكن + وجبات لطلبة جامعة باليرمو، بشرط دخل.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">متوقع صيف 2027</span>
+  </div>
+</article>
+<article class="card" data-id="esu-veneto">
+  <a class="card-hit" href="scholarship/esu-veneto.html" aria-label="منحة إقليم فينيتو للدراسة - البندقية وبادوفا وفيرونا"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منحة إقليم فينيتو للدراسة - البندقية وبادوفا وفيرونا</h3>
+  <p class="card-en" dir="ltr">Regione Veneto - right-to-study scholarship (via universities and ESU)</p>
+  <p class="card-sum">منحة نقدية + سكن ووجبات لطلبة جامعات فينيتو، بشرط دخل.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">متوقع صيف 2027</span>
+  </div>
+</article>
+<article class="card" data-id="edisu-piemonte">
+  <a class="card-hit" href="scholarship/edisu-piemonte.html" aria-label="منحة إيديسو بيمونتي الإقليمية - تورينو"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منحة إيديسو بيمونتي الإقليمية - تورينو</h3>
+  <p class="card-en" dir="ltr">EDiSU Piemonte - scholarship, housing and graduation prize</p>
+  <p class="card-sum">منحة إقليمية + سكن جامعي لطلبة جامعات تورينو، على أساس دخل الأسرة.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">متوقع صيف 2027</span>
+  </div>
+</article>
+<article class="card" data-id="ergo-emilia">
+  <a class="card-hit" href="scholarship/ergo-emilia.html" aria-label="منحة إير.جو الإقليمية - بولونيا وإميليا رومانيا"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">إيطاليا</span>
+  </div>
+  <h3 class="card-title">منحة إير.جو الإقليمية - بولونيا وإميليا رومانيا</h3>
+  <p class="card-en" dir="ltr">ER.GO Emilia-Romagna - right-to-study benefits</p>
+  <p class="card-sum">منحة إقليمية + سكن + وجبات لطلبة جامعات إميليا رومانيا.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس · ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إيطالي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">متوقع صيف 2027</span>
+  </div>
+</article>
+<article class="card" data-id="gks-undergraduate">
+  <a class="card-hit" href="scholarship/gks-undergraduate.html" aria-label="منحة الحكومة الكورية GKS للبكالوريوس"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">كوريا الجنوبية</span>
+  </div>
+  <h3 class="card-title">منحة الحكومة الكورية GKS للبكالوريوس</h3>
+  <p class="card-en" dir="ltr">Global Korea Scholarship for Undergraduate Degrees (GKS-U)</p>
+  <p class="card-sum">منحة كورية كاملة للبكالوريوس، عن طريق السفارة الكورية أو الجامعة مباشرة.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>كوري/إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">دورة 2027 قفلت — التالي سبتمبر 2027</span>
+  </div>
+</article>
+<article class="card" data-id="mext">
+  <a class="card-hit" href="scholarship/mext.html" aria-label="منحة الحكومة اليابانية MEXT"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">اليابان</span>
+  </div>
+  <h3 class="card-title">منحة الحكومة اليابانية MEXT</h3>
+  <p class="card-en" dir="ltr">MEXT Scholarship - Embassy Recommendation</p>
+  <p class="card-sum">منحة يابانية كاملة للدراسات العليا، والتقديم عن طريق السفارة اليابانية مش مباشرة.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي/ياباني</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">دورة 2028 بتفتح حوالي أبريل-مايو 2027</span>
+  </div>
+</article>
+<article class="card" data-id="chevening">
+  <a class="card-hit" href="scholarship/chevening.html" aria-label="منحة تشيفنينج البريطانية"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">بريطانيا</span>
+  </div>
+  <h3 class="card-title">منحة تشيفنينج البريطانية</h3>
+  <p class="card-en" dir="ltr">Chevening Scholarships</p>
+  <p class="card-sum">منحة كاملة لماجستير سنة واحدة في بريطانيا، للقادة الصاعدين من الدول المشاركة.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">مقفول دلوقتي — الدورة الجاية بتعلن على نفس الصفحة</span>
+  </div>
+</article>
+<article class="card" data-id="wlu-johnson">
+  <a class="card-hit" href="scholarship/wlu-johnson.html" aria-label="منحة جونسون - جامعة واشنطن ولي"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">الولايات المتحدة</span>
+  </div>
+  <h3 class="card-title">منحة جونسون - جامعة واشنطن ولي</h3>
+  <p class="card-en" dir="ltr">The Johnson Scholarship - Washington and Lee University</p>
+  <p class="card-sum">منحة تفوق كاملة في جامعة أمريكية صغيرة: الرسوم والسكن والأكل و10,000 دولار لمشروع صيفي، والطلبة الدوليين مؤهلين لها.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">دورة خريف 2027 قفلت 1 ديسمبر 2026</span>
+  </div>
+</article>
+<article class="card" data-id="rhodes">
+  <a class="card-hit" href="scholarship/rhodes.html" aria-label="منحة رودس - جامعة أكسفورد"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">بريطانيا</span>
+  </div>
+  <h3 class="card-title">منحة رودس - جامعة أكسفورد</h3>
+  <p class="card-en" dir="ltr">The Rhodes Scholarship</p>
+  <p class="card-sum">منحة كاملة للدراسات العليا في أكسفورد، باختيار على التفوق والقيادة.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير · دكتوراه</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">مقفول — بيفتح 2027 للالتحاق 2028</span>
+  </div>
+</article>
+<article class="card" data-id="fulbright-egypt">
+  <a class="card-hit" href="scholarship/fulbright-egypt.html" aria-label="منحة فولبرايت المصرية للماجستير"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">الولايات المتحدة</span>
+  </div>
+  <h3 class="card-title">منحة فولبرايت المصرية للماجستير</h3>
+  <p class="card-en" dir="ltr">Fulbright Egyptian Student Program - Master&#x27;s Degree</p>
+  <p class="card-sum">منحة كاملة لماجستير في أمريكا لحد سنتين، لكل التخصصات، للمصريين المقيمين في مصر.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>ماجستير</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">دورة 2028/2029 بتفتح فبراير 2027</span>
+  </div>
+</article>
+<article class="card" data-id="toronto-pearson">
+  <a class="card-hit" href="scholarship/toronto-pearson.html" aria-label="منحة ليستر بيرسون الدولية - جامعة تورونتو"></a>
+  <div class="card-top">
+    <span class="badge b-closed">مقفول</span>
+    <span class="flag">كندا</span>
+  </div>
+  <h3 class="card-title">منحة ليستر بيرسون الدولية - جامعة تورونتو</h3>
+  <p class="card-en" dir="ltr">Lester B. Pearson International Scholarship - University of Toronto</p>
+  <p class="card-sum">أكبر منحة في جامعة تورونتو للطلبة الدوليين: 4 سنين كاملة، بس لازم مدرستك ترشحك.</p>
+  <dl class="card-meta">
+    <div><dt>المرحلة</dt><dd>بكالوريوس</dd></div>
+    <div><dt>المجال</dt><dd>كل المجالات</dd></div>
+    <div><dt>اللغة</dt><dd>إنجليزي</dd></div>
+  </dl>
+  <div class="card-foot">
+    <span class="when w-closed">دورة سبتمبر 2027 قفلت 6 نوفمبر 2026</span>
+  </div>
+</article>
+  </section>
+  <p id="empty" class="empty" hidden>مفيش منحة مطابقة للفلاتر دي. جرّب تشيل شرط أو اتنين.</p>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <p>كل بيان في الموقع ده اتأكد من صفحة الجهة المانحة نفسها يوم <b>13 ديسمبر 2026</b>. المواعيد بتتغير من دورة لدورة، فافتح الرابط الرسمي قبل ما تجهز أي ورق.</p>
+    <p class="foot-contact"><a class="wa-btn small" href="https://wa.me/201552067467?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%D8%8C%20%D8%A8%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%85%D9%86%D8%AD%D8%AA%D9%8A" target="_blank" rel="noopener">كلّم على واتساب</a><span class="wa-num" dir="ltr">0155 206 7467</span></p>
+    <p class="fine"><span class="foot-mark"><svg class="mark" viewBox="0 0 512 512" aria-hidden="true"><rect x="86" y="86" width="340" height="340" rx="82" fill="none" stroke="currentColor" stroke-width="46"/><path d="M354 200H206M354 268H206" stroke="currentColor" stroke-width="46" stroke-linecap="round"/><path d="M354 336H262" stroke="#0D6B4F" stroke-width="46" stroke-linecap="round"/></svg></span> منحتي (minhaty) دليل مستقل، ومش تابع لأي جامعة أو مؤسسة. الروابط كلها بتروح للمصادر الرسمية.</p>
+  </div>
+</footer>
+<script>window.DATA=[{"slug":"polimi-merit","name":"منح التفوق الدولية - بوليتكنيك ميلانو","name_en":"Politecnico di Milano - Merit-Based International Scholarships a.y. 2027/28","provider":"جامعة Politecnico di Milano.","country":"it","city":"ميلانو / بياشينزا","levels":["master"],"fields":["engineering","design"],"status":"open","deadline":"2026-12-15","status_note":"يقفل 15 ديسمبر 2026","summary":"منح تفوق لماجستير الهندسة والتصميم في ميلانو، والتقديم بيقفل خلال أيام.","verified":"2026-12-13","coverage":"10 منح Platinum بقيمة 10,000 يورو، و18 منحة Gold بقيمة 8,000 يورو، و16 منحة Gold Piacenza بقيمة 5,000 يورو، ومنح Bronze Piacenza بقيمة 2,500 يورو (المبالغ إجمالية، وتتصرف على قسطين).","eligibility":"طالب دولي مقدم على أول سنة ماجستير إنجليزي في الجامعة. لازم تكون مقدم على القبول الأول - التقديم على المنحة لوحده مش كفاية.","deadline_note":"التقديم على المنحة من 1 أكتوبر 2026 لحد 15 ديسمبر 2026 الساعة 12 الضهر بتوقيت إيطاليا. النتيجة بتيجي على الإيميل خلال 3-4 شهور، والقبول بيدفع رسوم إدارية حوالي 190 يورو.","url":"https://www.polimi.it/fileadmin/user_upload/futuri_studenti/borse-di-studio/Merit_Based_Call_For_Applications_a.y._2027-2028.pdf","lang_short":"إنجليزي","lang":"الماجستير بالإنجليزي.","cert":"بكالوريوس وتقديم على ماجستير في الجامعة.","deadline_kind":"exact"},{"slug":"eiffel","name":"منحة إيفل الفرنسية للتميّز","name_en":"France Excellence Eiffel scholarship program","provider":"وزارة الخارجية الفرنسية - Campus France","country":"fr","city":"","levels":["master","phd"],"fields":["all"],"status":"open","deadline":"2027-01-06","status_note":"يقفل 6 يناير 2027","summary":"منحة فرنسية للماجستير والدكتوراه، والتقديم بيتم عن طريق جامعة فرنسية.","coverage":"منحة شهرية وبدل سفر وتأمين، بحسب قواعد البرنامج السنوية المنشورة على نفس الصفحة.","eligibility":"أقل من 29 سنة للماجستير وأقل من 35 سنة للدكتوراه، والتقديم مقبول من الجامعات الفرنسية بس — الطالب مش بيقدم بنفسه، لازم جامعة ترشحه.","deadline_note":"دورة 2027 مفتوحة: التقديم اتفتح أكتوبر 2026 ويقفل 6 يناير 2027، والنتايج من 12 أبريل 2027. التقديم عن طريق الجامعة الفرنسية اللي هتقبلك.","url":"https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence","lang_short":"فرنسي/إنجليزي","lang":"حسب البرنامج: فرنسي أو إنجليزي.","cert":"بكالوريوس للماجستير، أو ماجستير للدكتوراه.","verified":"2026-12-13","deadline_kind":"exact"},{"slug":"gates-cambridge","name":"منحة جيتس كامبريدج","name_en":"Gates Cambridge Scholarships","provider":"Gates Cambridge Trust - جامعة كامبريدج","country":"uk","city":"كامبريدج","levels":["master","phd"],"fields":["all"],"status":"open","deadline":"2027-01-06","status_note":"غالبًا 8 ديسمبر أو 6 يناير حسب الكورس","summary":"منحة كاملة للدراسات العليا في كامبريدج، باختيار على التفوق والقيادة الاجتماعية.","coverage":"منحة كاملة: مصاريف الجامعة + إعانة معيشة + مصاريف إضافية معتمدة، لمدة الدراسة.","eligibility":"دراسات عليا (ماجستير أو دكتوراه) في كامبريدج، وتقدم على الكورس الأول عن طريق الجامعة. الاختيار على التفوق الأكاديمي والقدرة على القيادة والخدمة.","deadline_note":"التقديم لدورة 2027/2028 مفتوح من 11 سبتمبر 2026. الميعاد بيعتمد على الكورس: غالبًا 8 ديسمبر 2026 أو 6 يناير 2027، والنتايج بتعلن بحلول 8 مارس 2027. راجع ميعاد كورسك في دليل كورسات الجامعة.","url":"https://www.gatescambridge.org/apply/timeline/","lang_short":"إنجليزي","lang":"إنجليزي — الدراسة في كامبريدج.","cert":"بكالوريوس (دراسات عليا) — مش لخريج ثانوية.","verified":"2026-12-13","deadline_kind":"customary"},{"slug":"hertie-school","name":"منح كلية هيرتي للسياسات العامة","name_en":"Hertie School, Berlin - Full and partial scholarships","provider":"كلية هيرتي، برلين (ماجستير السياسات العامة MPP، الشؤون الدولية MIA، علوم البيانات MDS).","country":"de","city":"برلين","levels":["master"],"fields":["policy","business","tech"],"status":"open","deadline":"2027-01-15","status_note":"أولوية غير الاتحاد الأوروبي 15 يناير 2027","summary":"ماجستير سياسات وإدارة وبيانات في برلين، منح كاملة وجزئية بتتفتح بعد القبول.","verified":"2026-12-13","coverage":"منح كاملة وجزئية بتغطي المصاريف بالكامل أو جزء منها، وكل منحة ليها صفحتها وشروطها.","eligibility":"لازم يتم قبولك في البرنامج الأول، وبعدين بتتفتح لك استمارة التمويل لمدة أسبوعين. المنح الكاملة غالبًا بتحتاج مقال إضافي.","deadline_note":"القبول بأولوية لغير الاتحاد الأوروبي: 15 يناير 2027 (الاتحاد الأوروبي: 15 فبراير). الميعاد النهائي للقبول 1 أغسطس 2027.","url":"https://www.hertie-school.org/en/study/funding/full-scholarships","lang_short":"إنجليزي","lang":"البرامج بالإنجليزي، ومحتاج IELTS أو TOEFL حسب البرنامج.","cert":"بكالوريوس وقبول في ماجستير هيرتي.","deadline_kind":"exact"},{"slug":"hanns-seidel","name":"منح مؤسسة هانس زايدل","name_en":"Hanns-Seidel-Stiftung - Stipendium","provider":"مؤسسة هانس زايدل (قريبة من الحزب المسيحي الاجتماعي البافاري).","country":"de","city":"","levels":["bachelor","master","phd"],"fields":["all"],"status":"open","deadline":"2027-01-15","status_note":"يقفل 15 يناير 2027","summary":"بكالوريوس وماجستير ودكتوراه في جامعات ألمانية، والبوابة مفتوحة دلوقتي.","verified":"2026-12-13","coverage":"إعانة شهرية + بدل كتب + تأمين + دعم تدريبي وبرامج موازية.","eligibility":"طالب مسجل أو متوقع التسجيل في جامعة ألمانية، تفوق دراسي والتزام اجتماعي، ومستوى ألماني مناسب للبرنامج.","deadline_note":"البوابة مفتوحة من 15 نوفمبر 2026 لحد 15 يناير 2027 الساعة 12 بتوقيت ألمانيا، وفي برامج ميعادها 31 يناير 2027. الدورة اللي بعدها 15 مايو - 15 يوليو 2027.","url":"https://www.hss.de/stipendium/bewerbung/","lang_short":"ألماني","lang":"مستوى ألماني مناسب للبرنامج.","cert":"مسجل أو متوقع التسجيل في جامعة ألمانية.","deadline_kind":"exact"},{"slug":"bocconi-merit","name":"منح التفوق للدراسات العليا - بوكوني","name_en":"Bocconi University - Graduate Merit Awards a.y. 2027-28","provider":"جامعة بوكوني، ميلانو.","country":"it","city":"ميلانو","levels":["master"],"fields":["business"],"status":"open","deadline":"2027-01-26","status_note":"الجولة التانية 26 يناير 2027","summary":"إعفاء كامل أو جزئي من مصاريف الماجستير، تلقائي مع ملف القبول.","verified":"2026-12-13","coverage":"إعفاء كامل أو جزئي من مصاريف الدراسة، وممكن تتحول لمنحة باسم أحد المتبرعين. بتتجدد سنويًا لو حققت شروط الدرجات.","eligibility":"مفيش استمارة منفصلة: كل المتقدمين للقبول بيتقارنوا تلقائيًا، وأعلى الملفات بياخدوا المنحة. لازم تقبل المنحة وتدفع التسجيل في الميعاد.","deadline_note":"بيتبع جولات القبول: الجولة الأولى قفلت 29 أكتوبر 2026، والثانية من 30 أكتوبر 2026 لحد 26 يناير 2027 الساعة 3 العصر بتوقيت إيطاليا، والتالتة لحد 11 مارس، والرابعة لحد 29 أبريل 2027. معظم المنح بتتوزع في الجولات الأولى.","url":"https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28","lang_short":"إنجليزي","lang":"الماجستير بالإنجليزي.","cert":"بكالوريوس وتقديم على ماجستير في بوكوني.","deadline_kind":"exact"},{"slug":"khalifa-tiers","name":"منح جامعة خليفة للطلبة الدوليين","name_en":"Khalifa University Undergraduate Scholarships for International Students","provider":"جامعة خليفة للعلوم والتكنولوجيا - أبوظبي","country":"ae","city":"أبوظبي","levels":["bachelor"],"fields":["engineering","tech","science"],"status":"open","deadline":"2027-02-01","status_note":"التقديم لخريف 2027 مفتوح لحد 1 فبراير 2027","summary":"منحة بتتقرر مع القبول نفسه: المستوى الأول بيغطي الرسوم كاملة، والمستويات التانية إعفاء جزئي.","coverage":"المستوى الأول: الرسوم الدراسية كاملة + الكتب. المستوى التاني 75%، والتالت 50%، والرابع 25%، والخامس الكتب بس. كلها بتيجي مع القبول ومفيش طلب منحة منفصل.","eligibility":"طالب دولي متقدم لبكالوريوس في الجامعة، ومتخرج من الثانوية في آخر سنتين. القرار بالتفوق الأكاديمي وعدد المقاعد محدود، والوفاء بالحد الأدنى مش ضمان للمنحة.","deadline_note":"1 فبراير 2027 لخريف 2027، والقرار بييجي مع نتيجة القبول. التقديم بيحتاج اختبار قبول داخلي للجامعة.","url":"https://www.ku.ac.ae/scholarships-undergraduate","url2":{"label":"مواعيد وشروط القبول","url":"https://www.ku.ac.ae/undergraduate-admissions"},"lang_short":"إنجليزي","lang":"الدراسة بالإنجليزي في تخصصات الهندسة والعلوم.","cert":"شهادة ثانوية بمواد علمية (بريطاني أو أمريكي أو IB أو ما يعادله) + اختبار قبول الجامعة.","verified":"2026-12-13","deadline_kind":"exact"},{"slug":"csc-china","name":"منحة الحكومة الصينية CSC","name_en":"Chinese Government Scholarship (CSC)","provider":"وزارة التعليم الصينية (CSC) - منصة Study in China","country":"cn","city":"","levels":["bachelor","master","phd"],"fields":["all"],"status":"open","deadline":"2027-02-14","status_note":"يقفل 14 فبراير 2027","summary":"منحة صينية كاملة للبكالوريوس والماجستير والدكتوراه، والتقديم أونلاين.","coverage":"منحة كاملة: مصاريف الدراسة + سكن جامعي + إعانة شهرية + تأمين. بعض المسارات بتشمل تذاكر السفر وبعضها لأ.","eligibility":"مش صيني الجنسية، وبصحة جيدة. السن: أقل من 25 للبكالوريوس، أقل من 35 للماجستير، أقل من 40 للدكتوراه. للبكالوريوس مطلوب اختبار CSCA، وللدراسة بالصيني مطلوب HSK 3 على الأقل.","deadline_note":"دورة 2027/2028 مفتوحة والتقديم أونلاين على منصة Study in China لحد 14 فبراير 2027. بعض الدول بتحتاج ترشيح من الوزارة أو السفارة قبل الميعاد ده، فاسأل سفارة الصين في القاهرة.","url":"https://www.campuschina.org/","lang_short":"صيني/إنجليزي","lang":"الدراسة بالصيني في الغالب (HSK 3 على الأقل)، وفيه برامج بالإنجليزي.","cert":"الثانوية مقبولة للبكالوريوس (مع اختبار CSCA) — مناسبة لخريج الثانوية.","verified":"2026-12-13","deadline_kind":"exact"},{"slug":"bristol-think-big","name":"منح Think Big للبكالوريوس - جامعة بريستول","name_en":"Think Big Undergraduate Scholarships - University of Bristol","provider":"جامعة بريستول","country":"uk","city":"بريستول","levels":["bachelor"],"fields":["all"],"status":"open","deadline":"2027-03-19","status_note":"يقفل 19 مارس 2027 الساعة 1 بتوقيت بريطانيا","summary":"خصم كبير من رسوم البكالوريوس لمدة 4 سنين للطلبة الدوليين في جامعة بريستول.","coverage":"6,500 جنيه إسترليني أو 13,000 جنيه إسترليني في السنة، لمدة 4 سنين دراسة. وفيه منح متخصصة بنفس القيمة لكل كلية على حدة.","eligibility":"طالب دولي بيتحمل رسوم خارجية ومتقدم لكورس بكالوريوس مؤهل في بريستول. المنحة خصم من الرسوم مش نقدية.","deadline_note":"19 مارس 2027 الساعة 1 بتوقيت بريطانيا. النتيجة أول مايو 2027، ولازم تأكد قبول المنحة آخر مايو.","url":"https://www.bristol.ac.uk/international/fees-finance/scholarships/","lang_short":"إنجليزي","lang":"الدراسة بالإنجليزي.","cert":"شهادة ثانوية + قبول في كورس مؤهل + مستوى الإنجليزي اللي الكورس بيطلبه.","verified":"2026-12-13","deadline_kind":"exact"},{"slug":"aus-president","name":"منحة رئيس الجامعة - الجامعة الأمريكية بالشارقة","name_en":"President's Scholarship - American University of Sharjah","provider":"الجامعة الأمريكية بالشارقة (AUS)","country":"ae","city":"الشارقة","levels":["bachelor"],"fields":["all"],"status":"open","deadline":"2027-04-01","status_note":"ميعاد التقديم لخريف 2027: 1 أبريل 2027","summary":"منحة كاملة للطلبة اللي خلصوا ثانوية بره الإمارات: رسوم وسكن وتذاكر وتأمين ودعم شهري.","coverage":"الرسوم واللاب كاملة + إعفاء من رسوم التقديم + دعم شهري + سكن داخل الحرم + 3 تذاكر طيران خلال سنوات الدراسة + تأمين صحي.","eligibility":"لازم تكون خلصت الثانوية بره الإمارات، وتاخد قبول من الجامعة الأول قبل ما تقدم على المنحة. التقييم على التفوق في آخر 3 سنين دراسة، وفيه فيديو 3 دقايق بيشرح ليه المفروض تترشح.","deadline_note":"1 أبريل 2027 لخريف 2027، ووقت القبول لازم يكون محسوب قبل الميعاد.","url":"https://www.aus.edu/admissions/financial-grants-and-scholarships","lang_short":"إنجليزي","lang":"الدراسة بالإنجليزي.","cert":"شهادة ثانوية (تقديرات آخر 3 سنين، وسنة أخيرة متوقعة لو لسه بتدرس).","verified":"2026-12-13","deadline_kind":"exact"},{"slug":"sheffield-ius-2027","name":"منحة الطلبة الدوليين للبكالوريوس - جامعة شيفيلد","name_en":"International Undergraduate Scholarship 2027 - University of Sheffield","provider":"جامعة شيفيلد","country":"uk","city":"شيفيلد","levels":["bachelor"],"fields":["all"],"status":"open","deadline":"2027-06-02","status_note":"لازم تختار شيفيلد كاختيار أساسي أو بديل قبل 2 يونيو 2027","summary":"خصم سنوي من الرسوم بيتاخد تلقائي للطلبة الدوليين، من غير طلب منحة منفصل.","coverage":"2,500 جنيه إسترليني في السنة، بحد أقصى 10,000 جنيه في 4 سنين، وبتتخصم من الرسوم الدراسية. التجديد مشروط بمعدل 60% في السنة اللي قبلها.","eligibility":"طالب دولي بيتحمل رسوم خارجية، بيدرس بكالوريوس كامل الوقت، وبيبدأ أول سنة سبتمبر 2027. ممنوعة مع منحة أو رعاية تانية، ومش متاحة لكليات الطب وطب الأسنان.","deadline_note":"2 يونيو 2027 الساعة 4 العصر بتوقيت بريطانيا، والشرط إن شيفيلد تكون اختيارك الأساسي أو البديل. مفيش طلب منفصل للمنحة.","url":"https://sheffield.ac.uk/international/fees-and-funding/scholarships/undergraduate/international-undergraduate-scholarship-2027","lang_short":"إنجليزي","lang":"الدراسة بالإنجليزي.","cert":"شهادة ثانوية وقبول في بكالوريوس شيفيلد.","verified":"2026-12-13","deadline_kind":"exact"},{"slug":"cattolica-ucsc","name":"منح الجامعة الكاثوليكية الدولية","name_en":"Università Cattolica del Sacro Cuore - UCSC International Scholarship 2027/28","provider":"الجامعة الكاثوليكية (Cattolica)، ميلانو وبرشينشيا وروما وكريمونا.","country":"it","city":"ميلانو وبرشينشيا وروما وكريمونا","levels":["bachelor","master"],"fields":["all"],"status":"open","deadline":"2027-06-23","status_note":"يقفل 23 يونيو 2027","summary":"7 منح بقيمة 3,000 يورو لكل منحة، لبكالوريوس وماجستير في الجامعة الكاثوليكية.","verified":"2026-12-13","coverage":"7 منح بقيمة 3,000 يورو لكل منحة (خصم من المصاريف)، والاختيار على أساس الملف والمقابلة.","eligibility":"طالب دولي مقدم على برنامج في الجامعة، ومحتاج تقديم منفصل للمنحة عبر إرشادات التقديم على نفس الصفحة.","deadline_note":"الطلبات المقدمة لحد 23 يونيو 2027. ولاحظ إن منح MAECI ومنح EDUCatt/DSU مسار تاني منفصل.","url":"https://international.unicatt.it/ucscinternational-admission-and-tuition-tuition-fee-and-scholarships","lang_short":"إيطالي/إنجليزي","lang":"إيطالي للبرامج الإيطالية، وإنجليزي للبرامج الدولية.","cert":"الثانوية للبكالوريوس، أو بكالوريوس للماجستير.","deadline_kind":"exact"},{"slug":"germany-public-unis","name":"الجامعات الحكومية الألمانية - من غير مصاريف دراسة","name_en":"German public universities - tuition-free study","provider":"الجامعات الحكومية في ألمانيا","country":"de","city":"","levels":["bachelor","master"],"fields":["all"],"status":"open","deadline":"2027-07-15","status_note":"مواعيد التقديم للفصل الشتوي 15 يوليو","summary":"أغلب الجامعات الحكومية الألمانية من غير مصاريف دراسة، بس محتاجة شهادة معترف بيها ولغة.","coverage":"مفيش مصاريف دراسة في أغلب الجامعات الحكومية. اللي بتدفعه هو رسم الفصل (Semesterbeitrag) اللي بيغطي المواصلات والخدمات الطلابية، والمبلغ بيتغير من جامعة لجامعة.","eligibility":"شهادة ثانوية معترف بيها كدخول للجامعة (Hochschulzugangsberechtigung). لو شهادتك مش معترف بيها على طول، لازم ستودينكوليج الأول. ومحتاج إثبات مالي للحصول على التأشيرة: 992 يورو في الشهر (حساب مقفل).","deadline_note":"مواعيد التقديم للفصل الشتوي عادة 15 يوليو، وللفصل الصيفي 15 يناير. المواعيد الدقيقة على موقع كل جامعة، والتقديم غالبًا عن طريق uni-assist.","url":"https://www.daad.de/en/studying-in-germany/living-in-germany/finances/","lang_short":"ألماني","lang":"أكثر من 90% من برامج البكالوريوس في ألمانيا بالألماني، والجامعات بتطلب C1 (DSH أو TestDaF).","cert":"الثانوية المصرية (ثانوية عامة) مش بتدي دخول مباشر للجامعة الألمانية في الغالب: محتاجة ستودينكوليج + اختبار Feststellungsprüfung. التأكد من uni-assist أو قاعدة anabin.","verified":"2026-12-13","deadline_kind":"customary"},{"slug":"erasmus-mundus","name":"إيراسموس موندوس - ماجستير مشترك","name_en":"Erasmus Mundus Joint Masters","provider":"الاتحاد الأوروبي (EACEA)","country":"eu","city":"","levels":["master"],"fields":["all"],"status":"open","deadline":null,"status_note":"لكل برنامج ميعاده — أغلبها بين أكتوبر ويناير","summary":"ماجستير مشترك بين جامعات في أكتر من بلد أوروبي، وفيه منح للطلبة المختارين.","coverage":"المنحة بتغطي المصاريف والإقامة والسفر لطلبة مختارين، ومش كل البرامج بتدي منحة. البرنامج نفسه بيتاخد في بلدين أو أكتر.","eligibility":"ماجستير مشترك بين جامعات أوروبية. التقديم على البرنامج نفسه مش على الاتحاد الأوروبي، وكل برنامج بيحدد شروطه ولغته وميعاده.","deadline_note":"دليل الاتحاد الأوروبي فيه 198 برنامج ممول حاليًا، وأغلب البرامج بتقبل الطلبات بين أكتوبر ويناير للدراسة في السنة اللي بعدها. مفيش ميعاد موحد، فلازم تفتح صفحة البرنامج اللي يعجبك.","url":"https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en","lang_short":"إنجليزي/لغات","lang":"أغلب البرامج بالإنجليزي، وبعضها بلغة البلد.","cert":"بكالوريوس — مش لخريج ثانوية.","verified":"2026-12-13","deadline_kind":null},{"slug":"nl-scholarship","name":"منحة هولندا NL","name_en":"NL Scholarship (formerly Holland Scholarship)","provider":"وزارة التعليم الهولندية وجامعات هولندية","country":"nl","city":"","levels":["bachelor","master"],"fields":["all"],"status":"open","deadline":null,"status_note":"مفتوح لدورة 2027/2028 — الموعد النهائي حسب الجامعة","summary":"5,000 يورو للسنة الأولى، لبكالوريوس أو ماجستير في جامعات هولندية مشاركة.","coverage":"5,000 يورو بتتصرف في السنة الأولى من الدراسة. مش منحة كاملة، وبتتخصم من المصاريف حسب الجامعة.","eligibility":"جنسية من برة المنطقة الأوروبية الاقتصادية، ومتقدم على بكالوريوس أو ماجستير بدوام كامل في جامعة مشاركة، ومش حاصل على شهادة من هولندا قبل كده.","deadline_note":"الصفحة الرسمية بتقول إن التقديم لدورة 2027/2028 مفتوح. مفيش ميعاد موحد: كل جامعة مشاركة بتحدد ميعادها وشرطها، فلازم تراجع صفحة الجامعة اللي هتقدم فيها.","url":"https://www.studyinnl.org/finances/holland-scholarship","lang_short":"إنجليزي/هولندي","lang":"البرامج الدولية في هولندا بالإنجليزي، وفيه برامج بالهولندي.","cert":"الثانوية للبكالوريوس (بشروط الجامعة)، أو بكالوريوس للماجستير.","verified":"2026-12-13","deadline_kind":null},{"slug":"heinrich-boell","name":"منح مؤسسة هاينريش بول","name_en":"Heinrich-Böll-Stiftung - Scholarships for Graduates and PhD students","provider":"مؤسسة هاينريش بول (قريبة من حزب الخضر)، برلين.","country":"de","city":"برلين","levels":["master","phd"],"fields":["all"],"status":"soon","deadline":"2027-03-01","status_note":"يفتح 15 يناير 2027","summary":"ماجستير ودكتوراه في جامعات ألمانية، والأولوية لدول قائمة DAC ومنها مصر.","verified":"2026-12-13","coverage":"إعانة شهرية + مصاريف الدراسة + تأمين، لمدة الدراسة (بحد أقصى المدة القياسية).","eligibility":"خريج أول درجة من برة ألمانيا وممكن يقدم قبل ما يبدأ الماجستير. الأولوية للمتقدمين من دول قائمة DAC - ومصر على قائمة DAC الحالية لدى OECD. الأفضلية كمان للي لسه ما استقروش في ألمانيا وقت التقديم.","deadline_note":"البوابة بتفتح 15 يناير 2027 وتقفل 1 مارس 2027. الدورة اللي بعدها 15 يوليو - 1 سبتمبر 2027.","url":"https://www.boell.de/en/applying-scholarship","lang_short":"ألماني","lang":"الدراسة في جامعات ألمانية، واللغة حسب البرنامج (أغلبها ألماني).","cert":"بكالوريوس أو ماجستير، وقبول في جامعة ألمانية.","deadline_kind":"exact"},{"slug":"luiss-25","name":"25 منحة ماجستير للطلبة الدوليين - لوييس","name_en":"Luiss Guido Carli - 25 Scholarships for International Students, a.y. 2027/2028","provider":"جامعة لوييس، روما.","country":"it","city":"روما","levels":["master"],"fields":["business","law","policy"],"status":"soon","deadline":"2027-04-15","status_note":"يفتح 28 يناير 2027","summary":"25 منحة ماجستير للطلبة الدوليين في لوييس روما، عن طريق اختبار القبول.","verified":"2026-12-13","coverage":"25 منحة دراسية للسنة الأكاديمية 2027/2028 (قيمة كل منحة وتفاصيل التغطية في الباندو المنشور على نفس الصفحة).","eligibility":"جنسية غير إيطالية، والقبول في أول سنة ماجستير عن طريق اختبار القبول.","deadline_note":"التقديم من 28 يناير 2027 لحد 15 أبريل 2027 الساعة 12 الضهر بتوقيت إيطاليا. النتايج في يونيو 2027.","url":"https://www.luiss.it/en/university/bandi/call-applications-awarding-25-scholarships-international-students-admitted-first-year-luiss-masters-degree-programme-ay-20272028-admission-test","lang_short":"إنجليزي","lang":"الماجستير بالإنجليزي.","cert":"بكالوريوس واختبار قبول لوييس.","deadline_kind":"exact"},{"slug":"friedrich-naumann","name":"منح مؤسسة فريدريش ناومان للحرية","name_en":"Friedrich-Naumann-Stiftung für die Freiheit - Scholarships","provider":"مؤسسة فريدريش ناومان (قريبة من الحزب الديمقراطي الحر).","country":"de","city":"","levels":["bachelor","master","phd"],"fields":["all"],"status":"soon","deadline":"2027-04-30","status_note":"يفتح 1 أبريل 2027","summary":"منح الحرية للبكالوريوس والماجستير والدكتوراه، فترتين تقديم في السنة.","verified":"2026-12-13","coverage":"إعانة شهرية + دعم مادي وغير مادي (برامج تدريب وشبكة خريجين).","eligibility":"طالب في جامعة ألمانية، تفوق دراسي والتزام مدني، والتقديم أونلاين فقط من خلال البوابة.","deadline_note":"فترتان كل سنة: 1 - 30 أبريل و1 - 31 أكتوبر، والميعاد النهائي 11:59 مساءً. القادم 1 - 30 أبريل 2027.","url":"https://www.freiheit.org/scholarships-friedrich-naumann-foundation-freedom","lang_short":"ألماني","lang":"حسب البرنامج.","cert":"مسجل في جامعة ألمانية.","deadline_kind":"exact"},{"slug":"friedrich-ebert","name":"منح مؤسسة فريدريش إيبرت","name_en":"Friedrich-Ebert-Stiftung - Scholarship for international students","provider":"مؤسسة فريدريش إيبرت (قريبة من الحزب الاشتراكي الديمقراطي).","country":"de","city":"","levels":["bachelor","master"],"fields":["all"],"status":"soon","deadline":"2027-05-31","status_note":"الدورة الجاية 31 مايو 2027","summary":"بكالوريوس وماجستير في كل التخصصات، بألماني B2 على الأقل وبدون شرط شهادة.","verified":"2026-12-13","coverage":"إعانة شهرية + بدل كتب + تأمين + دعم إضافي للأسرة (بحسب شروط المؤسسة).","eligibility":"تقديم من الخارج أو خلال 15 شهر كحد أقصى من الإقامة في ألمانيا. مطلوب ألماني بمستوى B2 على الأقل (بيتقبل من غير شهادة). التقديم قبل أو مع بداية أول فصل دراسي للماجستير.","deadline_note":"الفصل الشتوي: لحد 30 نوفمبر (عدّى). الفصل الصيفي: لحد 31 مايو 2027.","url":"https://www.fes.de/studienfoerderung/faq/foerderung-von-auslaendischen-studierenden","lang_short":"ألماني","lang":"ألماني B2 على الأقل، وبيتقبل من غير شهادة.","cert":"بكالوريوس أو ماجستير، وقبول أو تسجيل في جامعة ألمانية.","deadline_kind":"exact"},{"slug":"konrad-adenauer","name":"منح مؤسسة كونراد أديناور للطلبة الدوليين","name_en":"Konrad-Adenauer-Stiftung - International Students and Doctoral Candidates","provider":"مؤسسة كونراد أديناور (قريبة من الحزب المسيحي الديمقراطي).","country":"de","city":"","levels":["bachelor","master","phd"],"fields":["all"],"status":"soon","deadline":"2027-07-15","status_note":"الميعاد 15 يوليو 2027","summary":"منح الطلبة الدوليين في الجامعات الألمانية، والميعاد السنوي في يوليو.","verified":"2026-12-13","coverage":"إعانة شهرية + دعم دراسي وتدريبي وشبكة المؤسسة.","eligibility":"طالب في جامعة ألمانية (أو جامعة في الاتحاد الأوروبي أو سويسرا). اللي برة ألمانيا بيتقدم عن طريق مكتب المؤسسة في بلده، واللي في ألمانيا من خلال إجراءات التقديم الداخلية.","deadline_note":"فترة التقديم للطلبة المقيمين في ألمانيا بتقفل 15 يوليو كل سنة، والمقابلات في الخريف. القادم 15 يوليو 2027. مواعيد المكاتب في الدول بتختلف، فتراجع مع المكتب الإقليمي.","url":"https://www.kas.de/de/web/begabtenfoerderung-und-kultur/internationale-nachwuchsfoerderung","lang_short":"ألماني","lang":"حسب البرنامج.","cert":"مسجل في جامعة ألمانية أو أوروبية أو سويسرية.","deadline_kind":"customary"},{"slug":"invest-your-talent","name":"Invest Your Talent in Italy","name_en":"MAECI + Italian universities - Invest Your Talent in Italy","provider":"وزارة الخارجية الإيطالية مع جامعات إيطالية وشركات.","country":"it","city":"","levels":["master"],"fields":["business","engineering","tech"],"status":"soon","deadline":null,"status_note":"2027/28 لسه ما فتحتش","summary":"منحة شهرية 9 شهور + إعفاء مصاريف + تدريب في شركة، للاقتصاد والهندسة.","verified":"2026-12-13","coverage":"منحة شهرية لمدة 9 شهور (تاريخيًا 1,000 يورو في الشهر) + إعفاء من مصاريف الجامعة + تدريب في شركة.","eligibility":"مصر من الدول المؤهلة رسميًا في البرنامج. لازم تكون مقدم ومتقبل مبدئيًا في كورس ماجستير داخل البرنامج، ومش طالب في الجامعة الإيطالية بالفعل، ومؤهلك الدراسي يسمح بالتسجيل في الماجستير.","deadline_note":"الصفحة الرسمية بتقول حرفيًا إن التقديم للسنة الأكاديمية 2027/2028 لسه ما فتحش. تابع نفس الصفحة ونفس بوابة التقديم.","url":"https://investyourtalent.esteri.it/SitoIYT/EN/how-does-it-work","lang_short":"إنجليزي","lang":"الماجستير بالإنجليزي.","cert":"بكالوريوس وقبول مبدئي في برنامج داخل البرنامج.","deadline_kind":null},{"slug":"studienkolleg","name":"الستودينكوليج - سنة تحضير للجامعة الألمانية","name_en":"Studienkolleg and Feststellungsprüfung","provider":"ستودينكوليجات ألمانية (بإشراف الجامعات)","country":"de","city":"","levels":["prep"],"fields":["all"],"status":"soon","deadline":null,"status_note":"المواعيد على موقع كل ستودينكوليج","summary":"سنة تحضير بألماني ومواد التخصص، بتنتهي باختبار بيديك دخول الجامعة الألمانية.","coverage":"السنة نفسها مش منحة: فيها رسوم دراسية ورسوم اختبار، والمبالغ بتختلف من ستودينكوليج للتاني. بعض الولايات بتدعم الطلبة، وفيه ستودينكوليجات بتمنح إعفاءات.","eligibility":"لازم تكون شهادتك مش معترف بيها كدخول مباشر للجامعة (وده حال الثانوية المصرية في الغالب)، وألماني B2 للدخول، وبتقدم عن طريق uni-assist أو الجامعة. بعد النجاح في Feststellungsprüfung بتقدر تقدم على الجامعات في ألمانيا.","deadline_note":"كل ستودينكوليج بيحدد مواعيده، وغالبًا التقديم للفصل الشتوي بيقفل في الربيع وأول الصيف. راجع قائمة DAAD وقاعدة anabin قبل أي حاجة.","url":"https://www.daad.de/en/studying-in-germany/requirements/studienkollegs/","lang_short":"ألماني","lang":"ألماني B2 للدخول للستودينكوليج في ألمانيا، وبعدها C1 للجامعة.","cert":"مخصصة لخريجي الثانوية اللي شهادتهم مش معترف بيها مباشرة — يعني دي الطريق الأساسي لخريج الثانوية المصرية.","verified":"2026-12-13"},{"slug":"studienkolleg-egypt","name":"الستودينكوليج في مصر - القاهرة","name_en":"Studienkolleg Ägypten (Goethe-Institut Cairo)","provider":"معهد جوته - القاهرة","country":"de","city":"القاهرة","levels":["prep"],"fields":["all"],"status":"soon","deadline":null,"status_note":"المواعيد على صفحة المعهد","summary":"سنة تحضير ألمانية في القاهرة تنتهي باختبار Feststellungsprüfung، بدخول ألماني B1 بدل B2.","coverage":"برنامج تحضيري بأجر في القاهرة: لغة ألمانية ومواد التخصص، وبعده اختبار Feststellungsprüfung اللي بيديك دخول الجامعات الألمانية. الرسوم على صفحة المعهد.","eligibility":"بيدخلوك بألماني B1 (أقل من ستودينكوليجات ألمانيا اللي بتطلب B2)، وبتقدم بشهادتك الثانوية. الاختبار بيتعاد مرتين كحد أقصى.","deadline_note":"المعهد بيعلن مواعيد التقديم والدورات على صفحته. راجع الصفحة قبل ما تجهز الورق، لأن المواعيد مرتبطة ببداية الدورات.","url":"https://www.goethe.de/ins/eg/de/spr/stu/skb/faq.html","lang_short":"ألماني","lang":"ألماني B1 للدخول، والدراسة كلها بالألماني.","cert":"للثانوية المصرية: ده الطريق اللي بيبدأ من غير سفر، وبعده بتقدم على الجامعات الألمانية بشهادة الـFSP.","verified":"2026-12-13"},{"slug":"padova-foundation-year","name":"السنة التحضيرية - جامعة بادوفا","name_en":"University of Padova - Foundation Year","provider":"جامعة بادوفا","country":"it","city":"بادوفا","levels":["prep"],"fields":["all"],"status":"soon","deadline":null,"status_note":"التقديم بيتفتح قبل سبتمبر","summary":"سنة تحضير بإيطالي ومواد تخصص، لخريجي الثانوية اللي عايزين يبدأوا بكالوريوس في إيطاليا.","coverage":"سنة كاملة من سبتمبر ليونيو: كورس إيطالي إجباري + مسار تخصص (إنسانيات، علوم اجتماعية، أو STEM) + ورش تحضير لاختبارات القبول. المصاريف 6,000 يورو.","eligibility":"شهادة ثانوية بـ11 سنة تعليم على الأقل، وإنجليزي B2، واختبار قبول أونلاين بالإنجليزي. الحضور إجباري 70% على الأقل.","deadline_note":"البرنامج بيبدأ في سبتمبر، والتقديم بيفتح في الأشهر اللي قبله على صفحة الجامعة. راجع الصفحة لمواعيد دورة 2027/2028.","url":"https://www.unipd.it/en/foundation-year","lang_short":"إنجليزي + إيطالي","lang":"الدخول بإنجليزي B2، والكورس الإيطالي جوه البرنامج بيبدأ من الصفر.","cert":"مصممة أصلًا لخريجي الثانوية اللي تعليمهم 11 سنة. الثانوية المصرية 12 سنة، فبتقدر تقدم عليها لو عايز تجهز نفسك للجامعة الإيطالية.","verified":"2026-12-13"},{"slug":"turkiye-burslari","name":"المنح التركية الحكومية (Türkiye Bursları)","name_en":"Türkiye Bursları - Türkiye Scholarships","provider":"الحكومة التركية (YTB)","country":"tr","city":"","levels":["bachelor","master","phd"],"fields":["all"],"status":"soon","deadline":null,"status_note":"يفتح 10 يناير 2027 (الفترة السنوية 10 يناير – 20 فبراير)","summary":"منحة حكومية كاملة للبكالوريوس والماجستير والدكتوراه في جامعات تركيا، وبتشمل وضعك في الجامعة مش فلوس بس.","coverage":"الرسوم الدراسية كاملة + سكن + تأمين صحي + دعم شهري، والمنحة بتشمل وضعك في جامعة تركية، وبرامج أكاديمية واجتماعية وثقافية للطلبة الممنوحين.","eligibility":"للبكالوريوس: العمر أقل من 21 سنة، وحد أدنى 70% في الثانوية. التقديم أونلاين على موقع المنح ومجاني، ومفيش أي وسيط معتمد.","deadline_note":"دورة 2026 استقبلت الطلبات من 10 يناير لـ 20 فبراير 2026 وقفلت. التقويم الرسمي بيحدد نفس الفترة كل سنة (10 يناير – 20 فبراير)، ودورة 2027 لسه ما اتعلنش لها تاريخ رسمي منفصل.","url":"https://www.turkiyeburslari.gov.tr/","url2":{"label":"التقويم الرسمي للتقديم","url":"https://www.turkiyeburslari.gov.tr/calendar"},"lang_short":"تركي/إنجليزي","lang":"حسب الجامعة والبرنامج: في برامج بالتركي وبرامج بالإنجليزي.","cert":"شهادة ثانوية بمعدل 70% على الأقل للبكالوريوس، والعمر أقل من 21 سنة.","verified":"2026-12-13","deadline_kind":null},{"slug":"unito-talents4","name":"منح Talents 4 UniTo - جامعة تورينو","name_en":"University of Turin - Talents 4 UniTo","provider":"جامعة تورينو.","country":"it","city":"تورينو","levels":["master"],"fields":["all"],"status":"soon","deadline":null,"status_note":"متوقع ديسمبر 2026 - يناير 2027","summary":"40 منحة لمدة سنتين لأول سنة ماجستير إنجليزي في تورينو.","verified":"2026-12-13","coverage":"40 منحة لمدة سنتين للطلبة الدوليين (المبلغ والتفاصيل في الباندو).","eligibility":"طالب دولي بيتسجل في أول سنة ماجستير إنجليزي، والتقديم على منصة Apply@Unito.","deadline_note":"دورة 2026/27: الباندو اتنشر 15 ديسمبر 2025 والميعاد كان 29 يناير 2026. الدورة الجاية متوقعة بنفس التوقيت (ديسمبر 2026 - يناير 2027)، فراجع صفحة الجامعة.","url":"https://www.unito.it/avvisi/talents-4-unito-borse-di-studio-biennali-studenti-internazionali","lang_short":"إنجليزي","lang":"الماجستير بالإنجليزي.","cert":"بكالوريوس.","deadline_kind":null},{"slug":"maeci","name":"منح الحكومة الإيطالية للطلبة الأجانب","name_en":"MAECI - Italian Government Scholarships for Foreign Students","provider":"وزارة الخارجية والتعاون الدولي الإيطالية (MAECI) عبر منصة Study in Italy.","country":"it","city":"","levels":["master","phd","course"],"fields":["all"],"status":"soon","deadline":null,"status_note":"دورة 2027/28 لسه ما اتنشرتش","summary":"منح الحكومة الإيطالية للماجستير والدكتوراه وكورسات اللغة، ومصر ضمن الدول المؤهلة.","verified":"2026-12-13","coverage":"منحة شهرية + إعفاء من مصاريف التسجيل في الجامعة المتقبلة + تأمين (بحسب باندو السنة).","eligibility":"جنسية من الدول المؤهلة في القائمة الرسمية (مصر والعرب ضمن القائمة)، ومؤهل دراسي مناسب للبرنامج، وتقديم على البوابة الرسمية studyinitaly.esteri.it.","deadline_note":"الصفحة الرسمية لسه منشورة لدورة 2026/2027 (الباندو وقائمة الدول المؤهلة) - يعني الدورة دي مقفولة. دورة 2027/2028 لسه ما اتنشرتش على الموقع الرسمي بتاريخ 13 ديسمبر 2026، والمتوقع نزولها في الربيع زي كل سنة.","url":"https://www.esteri.it/en/servizi-opportunita/opportunita/borse-di-studio/per-cittadini-stranieri/borsestudio_stranieri/","lang_short":"إيطالي/إنجليزي","lang":"حسب البرنامج: إيطالي أو إنجليزي، وكورسات اللغة بالإيطالي.","cert":"بكالوريوس للماجستير، أو ماجستير للدكتوراه.","deadline_kind":null},{"slug":"stipendium-hungaricum","name":"منحة الحكومة الهنغارية (Stipendium Hungaricum)","name_en":"Stipendium Hungaricum Scholarship","provider":"الحكومة الهنغارية - والترشيح من قطاع الشئون الثقافية والبعثات في مصر","country":"hu","city":"","levels":["bachelor","master","phd"],"fields":["all"],"status":"soon","deadline":null,"status_note":"دورة 2027/28 هتفتح قريبًا، وميعاد القفل لسه مش منشور","summary":"منحة حكومية هنغارية للبكالوريوس والماجستير والدكتوراه، ومصر من الدول الشريكة فيها رسميًا.","coverage":"الرسوم الدراسية كاملة، ودعم لمصاريف السكن. تفاصيل الدعم الشهري والتأمين مكتوبة في دليل التقديم الرسمي لكل دورة.","eligibility":"لازم تكون من دولة شريكة، ومصر شريكة رسميًا. الترشيح بيمشي عن طريق قطاع الشئون الثقافية والبعثات بوزارة التعليم العالي المصرية، وبعدها التقديم على موقع المنحة.","deadline_note":"دورة 2026/27 قفلت. الموقع الرسمي بيقول إن التقديم لدورة 2027/28 هيفتح قريبًا، وميعاد القفل بيتعلن في دليل التقديم.","url":"https://stipendiumhungaricum.hu/","url2":{"label":"جهة الترشيح في مصر (قطاع الشئون الثقافية والبعثات)","url":"https://cdm.mohesr.gov.eg/"},"lang_short":"إنجليزي/هنغاري","lang":"برامج بالإنجليزي في معظم الجامعات، وفيه برامج بالهنغاري.","cert":"شهادة ثانوية للبكالوريوس، وبكالوريوس للماجستير. الشروط التفصيلية لكل تخصص في دليل التقديم.","verified":"2026-12-13","deadline_kind":null},{"slug":"qatar-university-international","name":"منحة الطلبة الدوليين - جامعة قطر","name_en":"Qatar University International Students Scholarship","provider":"جامعة قطر","country":"qa","city":"الدوحة","levels":["bachelor"],"fields":["all"],"status":"soon","deadline":null,"status_note":"مواعيد الطلبة الدوليين لدورة 2027 لسه ما اتحددتش على الموقع","summary":"منحة كاملة للطلبة الدوليين في جامعة قطر: رسوم وسكن وتذاكر وراتب شهري وتصريح إقامة.","coverage":"إعفاء كامل من الرسوم ورسوم الكتب + 500 ريال قطري شهريًا + سكن جامعي (طالبين في غرفة) مع مواصلات + تذكرة طيران سنوية ذهاب وعودة + تصريح إقامة برعاية الجامعة.","eligibility":"طالب دولي متقدم لبكالسيوس في جامعة قطر. مش متاح للمحولين من جامعات تانية ولا الزوار ولا اللي بيدور على بكالوريوس تاني. التقديم للمنحة في نفس فترة التقديم المعلنة، والاختيار تنافسي وبياخد في الاعتبار درجات IELTS أو TOEFL وSAT أو ACT.","deadline_note":"الجامعة بتقول على صفحة المواعيد إن مواعيد الطلبة الدوليين لسه ما اتحددتش. المنحة بتتطلب في نفس فترة التقديم المعلنة.","url":"https://www.qu.edu.qa/en-us/students/admission/scholarships/Pages/types.aspx","url2":{"label":"مواعيد التقديم الرسمية","url":"https://www.qu.edu.qa/en-us/students/admission/undergraduate/Pages/application-timeline.aspx"},"lang_short":"إنجليزي/عربي","lang":"برامج بالإنجليزي، وفيه مواد بالعربي.","cert":"شهادة ثانوية معتمدة + اختبار إنجليزي (IELTS أو TOEFL) ورياضيات (SAT أو ACT أو اختبار الجامعة).","verified":"2026-12-13","deadline_kind":null},{"slug":"sapienza-foundation-year","name":"السنة التحضيرية - جامعة سابينزا روما","name_en":"Sapienza University of Rome - Foundation Year","provider":"جامعة سابينزا - روما","country":"it","city":"روما","levels":["prep"],"fields":["all"],"status":"closed","deadline":null,"status_note":"دورة 2027/28 متوقعة ربيع 2027","summary":"سنة تحضير بالإنجليزي والإيطالي بتخليك تدخل بكالوريوس سابينزا من غير اختبار لغة إيطالي.","coverage":"برنامج سنة كاملة بالجامعة، بالإنجليزي والإيطالي، بيغطي مواد القبول في الطب والهندسة والعمارة والعلوم والإنسانيات. النجاح فيه بيديك الحق تقدم على بكالوريوس سابينزا من غير امتحان اللغة الإيطالي للطلبة غير الأوروبيين.","eligibility":"شهادة ثانوية من برة إيطاليا، وإنجليزي B2 على الأقل. الحضور إجباري 75%. التقديم بيتطلب كمان فيزا دراسة عن طريق يونيفرسيتالي.","deadline_note":"دورة 2026/2027: رسم مشاركة 200 يورو كان لازم يتدفع لحد 15 يونيو 2026، والفيزا عن طريق يونيفرسيتالي لحد 30 يونيو 2026. الدورة الجاية متوقعة ربيع 2027.","url":"https://www.uniroma1.it/it/pagina/foundation-year-sapienza-university-rome","lang_short":"إنجليزي + إيطالي","lang":"البرنامج بالإنجليزي والإيطالي، والدخول بإنجليزي B2.","cert":"للثانوية الأجنبية. مفيدة لو شهادتك أقل من 12 سنة أو عايز تدخل سابينزا من غير امتحان إيطالي.","verified":"2026-12-13"},{"slug":"daad-doctoral-programmes","name":"برامج الدكتوراه في ألمانيا","name_en":"DAAD - Doctoral Programmes in Germany","provider":"DAAD - المكتب الإقليمي في القاهرة.","country":"de","city":"","levels":["phd"],"fields":["all"],"status":"closed","deadline":null,"status_note":"التالي 31 أغسطس 2027","summary":"دكتوراه كاملة في ألمانيا بتمويل DAAD، بداية التمويل أكتوبر 2027.","verified":"2026-12-13","coverage":"منحة دكتوراه كاملة (إعانة شهرية، تأمين، سفر) بحسب شروط البرنامج.","eligibility":"خريجون وطلبة دكتوراه من مصر، مع مؤهل دراسي مؤهل للدكتوراه في ألمانيا.","deadline_note":"31 أغسطس 2026 - عدّى. الدورة الجاية متوقعة 31 أغسطس 2027.","url":"https://www.daad-egypt.org/en/find-funding/scholarship-database/","lang_short":"ألماني/إنجليزي","lang":"حسب البرنامج والمشرف.","cert":"ماجستير.","deadline_kind":null},{"slug":"ubc-international-scholars","name":"برنامج المنح الدولية - جامعة بريتش كولومبيا (UBC)","name_en":"UBC International Scholars Program","provider":"جامعة بريتش كولومبيا (UBC)","country":"ca","city":"فانكوفر / كيلونا","levels":["bachelor"],"fields":["all"],"status":"closed","deadline":null,"status_note":"دورة سبتمبر 2027 قفلت 2 ديسمبر 2026","summary":"منح على أساس الاحتياج والتفوق مع بعض، بتغطي من جزء من التكاليف لحد الدراسة والمعيشة كاملة، وفيها 4 مسارات.","coverage":"الجامعة بتحسب احتياجك المالي الفعلي وتغطي اللي ناقصك للدراسة والمعيشة، وفيه 4 مسارات: قيادة، ومناطق فقيرة أو في حرب، وتأثير اجتماعي، ومسار Vantage للطلبة اللي محتاجين سنة إنجليزي.","eligibility":"طالب دولي داخل كندا بتصريح دراسة، داخل من ثانوية معتمدة على أول بكالوريوس، وعنده احتياج مالي موثّق + تفوق أكاديمي. لازم ترشيح من مدرستك أو منظمة غير ربحية. اللي بيقدم هنا مش بيتقيّم على منح التفوق.","deadline_note":"دورة 2027: طلب المنحة بحلول 2 ديسمبر 2026 (12 الظهر بتوقيت المحيط الهادي)، والورق ومستوى الإنجليزي بحلول 31 يناير 2027. مواعيد الدورة الجاية لسه مش منشورة.","url":"https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/","lang_short":"إنجليزي","lang":"الدراسة بالإنجليزي.","cert":"شهادة ثانوية + مستوى الإنجليزي المطلوب في UBC + ترشيح من المدرسة.","verified":"2026-12-13","deadline_kind":null},{"slug":"daad-cotutelle","name":"دكتوراه بإشراف مشترك بين جامعتك وجامعة ألمانية","name_en":"DAAD - Bi-nationally Supervised Doctoral Degrees / Cotutelle","provider":"DAAD - المكتب الإقليمي بالقاهرة","country":"de","city":"","levels":["phd"],"fields":["all"],"status":"closed","deadline":null,"status_note":"التالي 31 أغسطس 2027","summary":"تمويل بحث دكتوراه بإشراف مشترك (Cotutelle) بين جامعتك وجامعة ألمانية.","coverage":"منحة DAAD للدكتوراه بإشراف مشترك: إعانة شهرية وتأمين وسفر، بحسب صفحة البرنامج. مدة التمويل 2 إلى 12 شهر في ألمانيا.","eligibility":"طالب دكتوراه مسجل في جامعتك، واتفق مع مشرف ألماني على إشراف مشترك (Cotutelle). التخصصات بحسب القائمة في إعلان البرنامج.","deadline_note":"31 أغسطس 2026، التصفية فبراير 2027 وبداية التمويل أكتوبر 2027 — عدّى. البرنامج سنوي، والدورة الجاية متوقعة 31 أغسطس 2027.","url":"https://www.daad-egypt.org/en/find-funding/scholarship-database/","lang_short":"ألماني/إنجليزي","lang":"حسب الجامعة والمشرف: ألماني أو إنجليزي.","cert":"محتاج ماجستير أو تسجيل دكتوراه في جامعتك — مش لخريج ثانوية.","verified":"2026-12-13"},{"slug":"berea-college","name":"كلية بيريا - دراسة كاملة من غير مصاريف","name_en":"Berea College - No-Tuition College","provider":"كلية بيريا (Berea College) - كنتاكي","country":"us","city":"بيريا، كنتاكي","levels":["bachelor"],"fields":["all"],"status":"closed","deadline":null,"status_note":"دورة خريف 2027 قفلت 30 نوفمبر 2026","summary":"كلية أمريكية بتغطي الرسوم والسكن والأكل لكل الطلبة المقبولين، ومنهم الطلبة الدوليين، والقبول تنافسي جدًا.","coverage":"الرسوم الدراسية والسكن والأكل والرسوم الإدارية 100% لكل الطالب المقبولين، مع لابتوب مجاني وشغل داخل الحرم بيتدفع عليه. في إيداع 2,200 دولار عند القبول، والكلية بتساعد اللي مش قادر عليه.","eligibility":"طالب دولي عنده احتياج مالي ومستوى إنجليزي كافي للدراسة. أقل من 40 طالب دولي في السنة، وغالبًا طالب واحد بس من كل دولة. مفيش قبول في الترم الربيعي، والقبول للخريف بس.","deadline_note":"الميعاد الدولي 30 نوفمبر من كل سنة، ودورة خريف 2027 قفلت 30 نوفمبر 2026. الدورة الجاية 30 نوفمبر 2027.","url":"https://www.berea.edu/admissions/admission-information/apply/checklist-items/international-faqs","url2":{"label":"صفحة التعليم من غير مصاريف","url":"https://www.berea.edu/no-tuition"},"lang_short":"إنجليزي","lang":"الدراسة بالإنجليزي، وبيتعمل اختبار لغة بعد القبول لتحديد لو محتاج كورس.","cert":"شهادة ثانوية، ومستوى إنجليزي كافي للمحاضرات والكتابة.","verified":"2026-12-13","deadline_kind":null},{"slug":"cafoscari-college","name":"كلية كا فوسكاري الدولية - البندقية","name_en":"Ca' Foscari International College (honours programme)","provider":"جامعة كا فوسكاري - البندقية","country":"it","city":"البندقية","levels":["bachelor","master"],"fields":["all"],"status":"closed","deadline":null,"status_note":"الإعلان بينزل في الربيع","summary":"مصاريف مخفّضة لـ1,000 يورو (بكالوريوس) أو 1,500 (ماجستير) + سكن 10 شهور في البندقية.","coverage":"12 مكان بكالوريوس و8 ماجستير كل سنة. المنحة قسيمة بتغطي جزء كبير من التكلفة: الطالب بيدفع 1,000 يورو في السنة للبكالوريوس و1,500 للماجستير، ومعاها سكن 10 شهور في مجمع سانتا مارتا وبرنامج الكلية الإضافي.","eligibility":"تعليم سابق برة النظام الإيطالي، والتقديم الأول على بكالوريوس أو ماجستير في كا فوسكاري، وبعدها التقديم على إعلان الكلية. الاختيار بالنقاط.","deadline_note":"إعلانات 2026/2027 اتنشرت في الربيع على صفحة الكلية. دورة 2027/2028 متوقعة في نفس التوقيت.","url":"https://www.unive.it/pag/19545/?L=1","lang_short":"إيطالي/إنجليزي","lang":"البرنامج الدراسي بالإيطالي أو الإنجليزي حسب التخصص، والكلية بتضيف كورسات بالإنجليزي.","cert":"الثانوية مقبولة للبكالوريوس. الماجستير محتاج بكالوريوس.","verified":"2026-12-13"},{"slug":"daad-summer-courses","name":"كورسات اللغة الألمانية الصيفية","name_en":"DAAD - University Summer Courses in Germany","provider":"DAAD.","country":"de","city":"","levels":["course"],"fields":["language"],"status":"closed","deadline":null,"status_note":"يفتح 1 سبتمبر 2027","summary":"كورس لغة ألمانية صيفي في جامعة ألمانية، منحة جزئية للكورس والإقامة.","verified":"2026-12-13","coverage":"منحة جزئية بتغطية مصاريف الكورس والإقامة (بحسب إعلان السنة).","eligibility":"طالب مسجل في بكالوريوس أو ماجستير في مصر، في أي تخصص، وبيحسّن ألماني.","deadline_note":"التقديم بيفتح 1 سبتمبر وبيقفل 30 أكتوبر كل سنة. دورة 2027 عدّت (30 أكتوبر 2026)، واللي بعدها 1 سبتمبر - 30 أكتوبر 2027.","url":"https://www.daad-egypt.org/en/find-funding/scholarship-database/","lang_short":"ألماني","lang":"الكورس نفسه لتحسين الألماني، ومحتاج مستوى مبدئي بيتحدد حسب الكورس.","cert":"طالب بكالوريوس أو ماجستير مسجل في مصر.","deadline_kind":null},{"slug":"unibo-talents","name":"منح International Talents - جامعة بولونيا","name_en":"University of Bologna - International Talents @Unibo","provider":"جامعة بولونيا (أقدم جامعة في أوروبا).","country":"it","city":"بولونيا","levels":["master"],"fields":["all"],"status":"closed","deadline":null,"status_note":"باندو يناير 2027","summary":"30 منحة بقيمة 6,500 يورو + إعفاء كامل لماجستير جامعة بولونيا.","verified":"2026-12-13","coverage":"30 منحة بقيمة 6,500 يورو إجمالي في السنة + إعفاء كامل من مصاريف الجامعة.","eligibility":"طالب دولي بيتسجل في أول سنة ماجستير، والاختيار على أساس الملف الدراسي. الباندو بينشر على بوابة المنح الرسمية bandi.unibo.it.","deadline_note":"الباندو بينزل سنويًا في يناير (باندو 2025/26 اتنشر 22 يناير)، ودورة 2026/27 محفوظة في أرشيف الجامعة. باندو 2027/28 لسه ما نزلش على البوابة الرسمية لحد تاريخ 13 ديسمبر 2026.","url":"https://bandi.unibo.it/agevolazioni/opportunita","lang_short":"إنجليزي","lang":"الماجستير بالإنجليزي.","cert":"بكالوريوس.","deadline_kind":null},{"slug":"daad-research-grants","name":"منح البحث في ألمانيا (دكتوراه وما بعد الدكتوراه)","name_en":"DAAD - Research Grants in Germany","provider":"DAAD - المكتب الإقليمي في القاهرة.","country":"de","city":"","levels":["phd"],"fields":["all"],"status":"closed","deadline":null,"status_note":"التالي 31 أغسطس 2027","summary":"تمويل بحث دكتوراه أو ما بعد الدكتوراه في ألمانيا من 2 لـ 12 شهر.","verified":"2026-12-13","coverage":"منحة شهرية + تأمين + سفر (تفاصيل المبالغ على صفحة البرنامج).","eligibility":"طلبة دكتوراه وباحثون في بداية مرحلة ما بعد الدكتوراه من مصر، بحسب قائمة التخصصات في الإعلان.","deadline_note":"31 أغسطس 2026 (التصفية فبراير 2027، بداية التمويل مايو 2027) - عدّى. البرنامج سنوي، فالدورة الجاية متوقعة 31 أغسطس 2027.","url":"https://www.daad-egypt.org/en/find-funding/scholarship-database/","lang_short":"ألماني/إنجليزي","lang":"حسب المشروع والمشرف.","cert":"ماجستير وتسجيل دكتوراه.","deadline_kind":null},{"slug":"unimi-excellence","name":"منح التفوق - جامعة ميلانو الحكومية","name_en":"Università degli Studi di Milano - Excellence Scholarships","provider":"جامعة ميلانو الحكومية (UniMi).","country":"it","city":"ميلانو","levels":["master"],"fields":["all"],"status":"closed","deadline":null,"status_note":"متوقع مايو 2027","summary":"منح تفوق لماجستير جامعة ميلانو الحكومية، بتتنشر عادة في مايو.","verified":"2026-12-13","coverage":"منحة تفوق سنوية للطلبة الدوليين (المبلغ في الباندو السنوي).","eligibility":"لازم تكون مقدم على برنامج ماجستير في الجامعة، والاختيار على أساس التفوق.","deadline_note":"دورة 2026/27: التقديم من 5 مايو لحد 15 يونيو 2026 (واتمدد لـ26 يونيو). الدورة الجاية متوقعة مايو 2027 بنفس النمط.","url":"https://www.unimi.it/en/study/financial-support/international-scholarships","lang_short":"إيطالي/إنجليزي","lang":"حسب البرنامج.","cert":"بكالوريوس.","deadline_kind":null},{"slug":"siena-excellence","name":"منح التفوق الدولية - جامعة سيينا","name_en":"University of Siena - Siena International Excellence Scholarships","provider":"جامعة سيينا.","country":"it","city":"سيينا","levels":["master"],"fields":["all"],"status":"closed","deadline":null,"status_note":"متوقع ربيع 2027","summary":"منحة تفوق سنوية لماجستير جامعة سيينا، لطلبة دوليين مش مقيمين في إيطاليا.","verified":"2026-12-13","coverage":"منحة سنوية للطلبة الدوليين (المبلغ والتفاصيل في باندو السنة على صفحة القبول).","eligibility":"لازم تكون مقدم على برنامج ماجستير في الجامعة (بحد أقصى برنامجين)، وشرط إنك ما تكونش مقيم في إيطاليا.","deadline_note":"دورة 2026/27 قفلت 26 مايو 2026، والقبول لازم يتأكد خلال 7 أيام من الإشعار. دورة 2027/28 متوقع تتنشر ربيع 2027 على نفس الصفحة.","url":"https://admission.unisi.it/?p=2283","lang_short":"إيطالي/إنجليزي","lang":"حسب البرنامج.","cert":"بكالوريوس.","deadline_kind":null},{"slug":"daad-epos","name":"منح الدراسات العليا المرتبطة بالتنمية - EPOS","name_en":"DAAD - Development-Related Postgraduate Courses (EPOS)","provider":"الهيئة الألمانية للتبادل العلمي (DAAD)، منحة فردية لكورسات مختارة في جامعات ألمانية.","country":"de","city":"","levels":["master"],"fields":["engineering","business"],"status":"closed","deadline":null,"status_note":"الدورة الجاية 2028/2029","summary":"منحة كاملة لماجستير مرتبط بالتنمية في كورسات مختارة داخل جامعات ألمانية، وكل كورس بيحدد ميعاده.","verified":"2026-12-13","coverage":"منحة DAAD كاملة للكورس (مصاريف الدراسة، إعانة شهرية، تأمين، سفر، وكورس لغة ألمانية حسب شروط كل كورس).","eligibility":"خريجون من الدول النامية والناشئة (مصر على قائمة الدول المؤهلة)، وكل كورس بيضيف شروطه: الخبرة العملية، اللغة، الدرجة المطلوبة.","deadline_note":"مفيش ميعاد مركزي: كل كورس بيحدد ميعاده. قائمة DAAD الرسمية لمواعيد دفعة 2027/2028 (ملف ST42، إصدار يونيو 2026) بتحوّل على صفحة كل كورس، والمواعيد وقعت في أغسطس-أكتوبر 2026 فعدّت. الدورة الجاية 2028/2029، وبعض الكورسات بتقبل كل سنتين.","url":"https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/epos/","url2":{"label":"قائمة المواعيد الرسمية","url":"https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/deadlines_2027_28.pdf"},"lang_short":"إنجليزي/ألماني","lang":"الكورسات بالإنجليزي أو الألماني حسب البرنامج، وكل كورس بيحدد المستوى المطلوب.","cert":"محتاج بكالوريوس وخبرة عملية.","deadline_kind":null},{"slug":"padova-excellence","name":"منح بادوفا الدولية للتفوق","name_en":"University of Padova - Padua International Excellence Scholarship Programme","provider":"جامعة بادوفا.","country":"it","city":"بادوفا","levels":["bachelor","master"],"fields":["all"],"status":"closed","deadline":null,"status_note":"الكول الجاي مش منشور","summary":"8,000 يورو في السنة + إعفاء كامل من المصاريف، لبكالوريوس وماجستير بالإنجليزي.","verified":"2026-12-13","coverage":"8,000 يورو إجمالي لكل سنة دراسية + إعفاء كامل من مصاريف الدراسة، والطالب بيدفع بس الرسم الإقليمي وطابع الضريبة. مدة المنحة سنتين للماجستير و3 سنين للبكالوريوس.","eligibility":"طالب دولي بيتقدم على كورس إنجليزي في بادوفا في الميعاد. مفيش استمارة منفصلة للمنحة: التقديم على الكورس بيدخلك المنافسة تلقائيًا.","deadline_note":"أول كول للقبول في 2027/2028 قفل 15 نوفمبر 2026. الكولات اللي بعده بتتنشر في إعلان القبول (Admission Notice) وبيتحدد فيه ميعاد نتيجة المنحة. راجع صفحة القبول باستمرار.","url":"https://www.unipd.it/en/padua-international-excellence-scholarship-programme","lang_short":"إنجليزي","lang":"البرامج المشمولة بالإنجليزي.","cert":"الثانوية للبكالوريوس، أو بكالوريوس للماجستير.","deadline_kind":null},{"slug":"unitrento","name":"منح جامعة ترينتو للطلبة من خارج الاتحاد الأوروبي","name_en":"UniTrento - Scholarships for international students","provider":"جامعة ترينتو.","country":"it","city":"ترينتو","levels":["bachelor","master"],"fields":["all"],"status":"closed","deadline":null,"status_note":"باندو 2027/28 لسه ما نزلش","summary":"7,200 يورو في السنة وإعفاء كامل من المصاريف للطلبة من خارج الاتحاد الأوروبي.","verified":"2026-12-13","coverage":"7,200 يورو في السنة لكل البرامج، و8,500 يورو في السنة للطالبات في تخصصات STEM، مع إعفاء كامل من مصاريف الدراسة. بتتصرف على قسطين، والقسط التاني مرتبط بعدد الساعات المكتسبة.","eligibility":"جنسية من خارج الاتحاد الأوروبي وإقامة برة إيطاليا، والقبول في برنامج بالجامعة. عدد المنح محدود والمنافسة على أساس التفوق.","deadline_note":"الباندو بيصدر سنويًا مع فتح القبول. صفحة الجامعة الرسمية ما بتنشرش ميعاد ثابت، فلازم تراجع صفحة المنح والقبول قبل ما تحجز.","url":"https://www.unitn.it/en/study/fees-scholarships-accommodation/scholarships-and-awards/scholarships-international-students","lang_short":"إيطالي/إنجليزي","lang":"حسب البرنامج.","cert":"الثانوية للبكالوريوس، أو بكالوريوس للماجستير.","deadline_kind":null},{"slug":"verona-international","name":"منح جامعة فيرونا للطلبة الدوليين","name_en":"University of Verona - international scholarships and flat-fee reduction","provider":"جامعة فيرونا","country":"it","city":"فيرونا","levels":["master"],"fields":["all"],"status":"closed","deadline":null,"status_note":"متوقع ربيع 2027","summary":"منحة سنوية وإعفاء جزئي من المصاريف لماجستير جامعة فيرونا بالإنجليزي.","coverage":"منحة دراسية سنوية وإعفاء جزئي من المصاريف (رسم ثابت مخفّض) للطلبة الدوليين في برامج الماجستير، والمبلغ بيتحدد في إعلان السنة.","eligibility":"شهادة جامعية أجنبية، وجنسية غير إيطالية (أو مزدوجة)، ومش مقيم في إيطاليا، ومتقدم على ماجستير في الجامعة. لازم 12 سنة تعليم قبل الجامعة.","deadline_note":"إعلان 2026/2027 قفل 31 مارس 2026. الإعلان بيتنشر سنويًا في نفس التوقيت، فدورة 2027/2028 متوقعة ربيع 2027.","url":"https://www.univr.it/en/our-services/international-degree-seeking-students","lang_short":"إنجليزي","lang":"برامج الماجستير الدولية في فيرونا بالإنجليزي. البرامج الإيطالية محتاجة اختبار لغة إيطالي.","cert":"بكالوريوس — مش لخريج ثانوية.","verified":"2026-12-13"},{"slug":"daad-helmut-schmidt","name":"منح هيلموت شميدت للسياسات العامة والحكم الرشيد","name_en":"DAAD - Helmut-Schmidt-Programme (PPGG)","provider":"DAAD مع 7 جامعات ألمانية (Passau، Erfurt، Osnabrück، Bonn-Rhein-Sieg وغيرها).","country":"de","city":"","levels":["master"],"fields":["policy","business"],"status":"closed","deadline":null,"status_note":"الدورة الجاية صيف 2027","summary":"ماجستير سياسات عامة وإدارة في 7 جامعات ألمانية، منحة كاملة وخبرة عملية مطلوبة.","verified":"2026-12-13","coverage":"منحة كاملة: إعانة شهرية، تأمين صحي، سفر، وكورس لغة ألمانية قبل الدراسة.","eligibility":"خريجون من دول نامية، خبرة عملية، تقديم بالإنجليزي أو الألماني، بحد أقصى كورسين بترتيب الأفضلية، وآخر شهادة بقالها أقل من 6 سنين.","deadline_note":"1 يونيو - 31 يوليو 2026 (دفعة 2027)، فعدّى. الدورة الجاية للدفعة 2028، متوقع صيف 2027 بنفس النمط.","url":"https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/in-deutschland-studieren-forschen-lehren/daad_helmut_schmidt_programme_current_announcement.pdf","lang_short":"إنجليزي/ألماني","lang":"حسب الجامعة: إنجليزي أو ألماني.","cert":"بكالوريوس وخبرة عملية، وآخر شهادة أقل من 6 سنين.","deadline_kind":null},{"slug":"dsu-toscana","name":"منحة DSU توسكانا الإقليمية - فلورنسا وبيزا وسيينا","name_en":"DSU Toscana - Regional right-to-study scholarship for foreign students","provider":"الجهة الإقليمية للدراسة في توسكانا (ARDSU / DSU Toscana).","country":"it","city":"فلورنسا وبيزا وسيينا","levels":["bachelor","master","phd"],"fields":["all"],"status":"closed","deadline":null,"status_note":"متوقع صيف 2027","summary":"منحة إقليمية لجامعات توسكانا، ومستندات الدخل مترجمة ومصدقة للطلبة الأجانب.","verified":"2026-12-13","coverage":"منحة سنوية + سكن + وجبات، على أساس دخل الأسرة.","eligibility":"تسجيل في جامعة في توسكانا. للطلبة الأجانب مطلوب مستندات الدخل الأصلية مترجمة ومصدقة قانونيًا، واللي كان واخد المنحة السنة اللي فاتت بيكفيه تجديد بدون مستندات الدخل.","deadline_note":"دورة 2026/2027 مقفولة. الباندو السنوي بينزل قبل بداية السنة الدراسية، فباندو 2027/2028 متوقع صيف 2027.","url":"https://www.dsu.toscana.it/-/foreign-students","lang_short":"إيطالي","lang":"حسب البرنامج في جامعات توسكانا.","cert":"الثانوية للبكالوريوس، أو بكالوريوس للماجستير.","deadline_kind":null},{"slug":"disco-lazio","name":"منحة DiSCo لاتسيو الإقليمية - روما","name_en":"DiSCo Lazio - Regional right-to-study scholarship","provider":"الجهة الإقليمية للدراسة في لاتسيو (DiSCo)، وتخدم جامعات روما ومنها Sapienza وTor Vergata.","country":"it","city":"روما","levels":["bachelor","master","phd"],"fields":["all"],"status":"closed","deadline":null,"status_note":"متوقع صيف 2027","summary":"منحة إقليمية لطلبة جامعات روما على أساس دخل الأسرة، مع سكن ووجبات.","verified":"2026-12-13","coverage":"منحة سنوية + سكن جامعي + وجبات + دعم إضافي (بحسب الباندو السنوي).","eligibility":"تسجيل في جامعة في لاتسيو + شروط دخل الأسرة والمستندات المطلوبة في الباندو، والتقديم أونلاين.","deadline_note":"باندو 2026/2027 قفل 22 يوليو 2026 (وبعدها فتح بس لتسليم premio di laurea). باندو 2027/2028 متوقع صيف 2027.","url":"https://laziodisco.it/bandi/bando-diritto-allo-studio-2026-2027/","lang_short":"إيطالي","lang":"حسب البرنامج في جامعات روما.","cert":"الثانوية للبكالوريوس، أو بكالوريوس للماجستير.","deadline_kind":null},{"slug":"edisu-pavia","name":"منحة EDiSU الإقليمية - جامعة بافيا (لومبارديا)","name_en":"EDiSU Pavia - Regional right-to-study scholarship","provider":"الجهة الإقليمية للدراسة في بافيا (EDiSU)، إقليم لومبارديا.","country":"it","city":"بافيا","levels":["bachelor","master"],"fields":["all"],"status":"closed","deadline":null,"status_note":"متوقع صيف 2027","summary":"منحة إقليمية + سكن ووجبات لطلبة جامعة بافيا، على أساس دخل الأسرة.","verified":"2026-12-13","coverage":"منحة إقليمية على أساس دخل الأسرة، بخيارين: (1) سكن في كوليجيو + وجبة يوميًا + لحد 4,479 يورو، أو (2) وجبة يوميًا + لحد 7,419 يورو.","eligibility":"لازم تكون مسجل في جامعة بافيا، وتقدم مستندات الدخل (للمصريين: مستندات مترجمة ومصدقة). التقديم أونلاين فقط من خدمات الطالب.","deadline_note":"باندو 2026/2027: الخيار الأول (سكن + وجبة + فلوس) قفل 4 أغسطس 2026 الساعة 3، والخيار التاني (وجبة + فلوس) قفل 15 سبتمبر 2026 الساعة 3. الدورة الجاية متوقعة صيف 2027.","url":"https://www.edisu.pv.it/en/services/call-for-ordinary-scholarship/","lang_short":"إيطالي","lang":"حسب البرنامج في جامعة بافيا.","cert":"الثانوية للبكالوريوس، أو بكالوريوس للماجستير.","deadline_kind":null},{"slug":"adisu-puglia","name":"منحة أديسو بوليا الإقليمية - باري","name_en":"ADISU Puglia - benefits and services","provider":"أديسو بوليا (إقليم بوليا)","country":"it","city":"باري","levels":["bachelor","master","phd"],"fields":["all"],"status":"closed","deadline":null,"status_note":"متوقع صيف 2027","summary":"منحة إقليمية + سكن + إعانة مطاعم لطلبة جامعات بوليا.","coverage":"منحة نقدية + سكن + خدمات مطاعم + منحة تخرج + دعم تنقل دولي، على أساس دخل الأسرة.","eligibility":"مسجل في جامعة أو معهد في بوليا، بشروط دخل وجدارة في الباندو السنوي.","deadline_note":"باندو 2026/2027: البكالوريوس والماجستير من 14 يوليو لحد 13 أغسطس 2026 الساعة 12، والدكتوراه من 1 أكتوبر لحد 30 أكتوبر 2026. الدورة الجاية صيف 2027.","url":"https://adisupuglia.it/area_letturaNotizia/636384/pagsistema.html/","lang_short":"إيطالي","lang":"حسب البرنامج. أغلب برامج البكالوريوس في بوليا بالإيطالي.","cert":"الثانوية مقبولة، وبعض البرامج ليها اختبار قبول.","verified":"2026-12-13"},{"slug":"adisurc-campania","name":"منحة أديسورك كامبانيا الإقليمية - نابولي","name_en":"ADISURC Campania - scholarship, housing and mobility","provider":"أديسورك كامبانيا","country":"it","city":"نابولي","levels":["bachelor","master","phd"],"fields":["all"],"status":"closed","deadline":null,"status_note":"متوقع صيف 2027","summary":"منحة إقليمية + سكن جامعي لطلبة جامعات نابولي وكامبانيا.","coverage":"منحة نقدية + مكان في سكن جامعي + إعانة تنقل دولي، على أساس دخل الأسرة.","eligibility":"مسجل في جامعة أو معهد في كامبانيا (نابولي فيدريكو الثاني، ساليرنو، سانيو وغيرها). الطلبة الأجانب بيعملوا ISEE parificato من مركز مساعدة ضريبي معتمد.","deadline_note":"باندو 2026/2027 قفل 10 سبتمبر 2026 الساعة 12. الدورة الجاية متوقعة صيف 2027.","url":"https://www.adisurcampania.it/approvazione-bando-di-concorso-2026-2027/","lang_short":"إيطالي","lang":"حسب البرنامج في جامعات كامبانيا.","cert":"الثانوية مقبولة، وبعض البرامج ليها اختبار قبول.","verified":"2026-12-13"},{"slug":"aliseo-liguria","name":"منحة أليزيو الإقليمية - جنوى وليغوريا","name_en":"ALiSEO Liguria - right-to-study benefits","provider":"أليزيو (إقليم ليغوريا)","country":"it","city":"جنوى","levels":["bachelor","master"],"fields":["all"],"status":"closed","deadline":null,"status_note":"متوقع صيف 2027","summary":"منحة إقليمية + سكن ووجبات لطلبة جامعات ليغوريا.","coverage":"منحة نقدية + سكن + وجبات لطلبة جامعات ليغوريا، على أساس دخل الأسرة.","eligibility":"مسجل في جامعة جنوى أو معهد في ليغوريا، بشروط دخل وجدارة في الباندو السنوي.","deadline_note":"باندو 2026/2027 اتنشر على موقع الأليزيو. الدورة الجاية متوقعة صيف 2027.","url":"https://www.aliseo.liguria.it/","lang_short":"إيطالي","lang":"حسب البرنامج في جامعة جنوى.","cert":"الثانوية مقبولة، وبعض البرامج ليها اختبار قبول.","verified":"2026-12-13"},{"slug":"ersu-palermo","name":"منحة إرسو باليرمو الإقليمية - صقلية","name_en":"ERSU Palermo - regional scholarship and services","provider":"إرسو باليرمو (إقليم صقلية)","country":"it","city":"باليرمو","levels":["bachelor","master","phd"],"fields":["all"],"status":"closed","deadline":null,"status_note":"متوقع صيف 2027","summary":"منحة إقليمية + سكن + وجبات لطلبة جامعة باليرمو، بشرط دخل.","coverage":"منحة نقدية + سكن + وجبات + خدمات جامعية، على أساس دخل الأسرة.","eligibility":"مسجل في جامعة باليرمو. شرط الدخل في باندو 2026/2027: ISEE لحد 23,000 يورو وISPE لحد 52,500 يورو.","deadline_note":"التقديم في دورة 2026/2027 كان من 5 يونيو لحد 22 يوليو 2026 الساعة 2. الدورة الجاية متوقعة صيف 2027.","url":"https://www.ersupalermo.it/2026/06/05/bando-di-concorso-per-lattribuzione-di-borse-di-studio-altri-contributi-economici-e-servizi-per-il-diritto-allo-studio-universitario/","lang_short":"إيطالي","lang":"حسب البرنامج في جامعة باليرمو.","cert":"الثانوية مقبولة، وبعض البرامج ليها اختبار قبول.","verified":"2026-12-13"},{"slug":"esu-veneto","name":"منحة إقليم فينيتو للدراسة - البندقية وبادوفا وفيرونا","name_en":"Regione Veneto - right-to-study scholarship (via universities and ESU)","provider":"إقليم فينيتو (عن طريق الجامعات وESU)","country":"it","city":"البندقية وبادوفا وفيرونا","levels":["bachelor","master","phd"],"fields":["all"],"status":"closed","deadline":null,"status_note":"متوقع صيف 2027","summary":"منحة نقدية + سكن ووجبات لطلبة جامعات فينيتو، بشرط دخل.","coverage":"منحة نقدية + سكن ووجبات عن طريق ESU، والمبلغ بيتغير حسب حالة الطالب (مغترب أو مقيم).","eligibility":"مسجل في جامعة في فينيتو. شرط الدخل في 2026/2027: ISEE أقل من 26,306.25 يورو وISPE أقل من 43,125.94 يورو، ومعاه شرط جدارة.","deadline_note":"باندو 2026/2027 صدر والمواعيد جواه. الدورة الجاية متوقعة صيف 2027، والميعاد بيتحدد في الباندو السنوي.","url":"https://www.unive.it/pag/8551/","lang_short":"إيطالي","lang":"حسب البرنامج. أغلب البكالوريوس في فينيتو بالإيطالي.","cert":"الثانوية مقبولة، وبعض البرامج ليها اختبار قبول.","verified":"2026-12-13"},{"slug":"edisu-piemonte","name":"منحة إيديسو بيمونتي الإقليمية - تورينو","name_en":"EDiSU Piemonte - scholarship, housing and graduation prize","provider":"إيديسو بيمونتي (إقليم بيمونتي)","country":"it","city":"تورينو","levels":["bachelor","master"],"fields":["all"],"status":"closed","deadline":null,"status_note":"متوقع صيف 2027","summary":"منحة إقليمية + سكن جامعي لطلبة جامعات تورينو، على أساس دخل الأسرة.","coverage":"منحة نقدية + مكان في سكن جامعي + منحة تخرج، على أساس دخل الأسرة. المبالغ بتتحدد في الباندو السنوي.","eligibility":"مسجل أو هيتسجل في جامعة أو معهد في إقليم بيمونتي، بشروط دخل (ISEE) وجدارة دراسية.","deadline_note":"باندو 2026/2027 اتنشر 21 يوليو 2026 وقفل 4 سبتمبر 2026 الساعة 12 بتوقيت إيطاليا. الدورة الجاية متوقعة صيف 2027.","url":"https://www.edisu.piemonte.it/novita/notices/richiesta-benefici-202627-pubblicazione-bando-di-concorso-e-avvio-procedura","lang_short":"إيطالي","lang":"حسب البرنامج اللي هتسجل فيه. أغلب البكالوريوس في تورينو بالإيطالي.","cert":"الثانوية المصرية (12 سنة) مقبولة للتسجيل، وبعض البرامج ليها اختبار قبول.","verified":"2026-12-13"},{"slug":"ergo-emilia","name":"منحة إير.جو الإقليمية - بولونيا وإميليا رومانيا","name_en":"ER.GO Emilia-Romagna - right-to-study benefits","provider":"إير.جو (إقليم إميليا رومانيا)","country":"it","city":"بولونيا ومودينا وبارما","levels":["bachelor","master","phd"],"fields":["all"],"status":"closed","deadline":null,"status_note":"متوقع صيف 2027","summary":"منحة إقليمية + سكن + وجبات لطلبة جامعات إميليا رومانيا.","coverage":"منحة نقدية + سكن + وجبات، على أساس دخل الأسرة، لطلبة جامعات ومعاهد إميليا رومانيا.","eligibility":"مسجل في جامعة أو معهد في إميليا رومانيا، بشروط دخل (ISEE) وجدارة. اللي دخلهم من برة إيطاليا بيقدموا مستندات مترجمة ومصدقة.","deadline_note":"باندو 2026/2027 صدر، والمواعيد جوه الباندو. الدورة الجاية متوقعة صيف 2027.","url":"https://www.er-go.it/cosa-fare-per/bandi-di-concorso","lang_short":"إيطالي","lang":"حسب البرنامج في جامعات إميليا رومانيا.","cert":"الثانوية مقبولة، وبعض البرامج ليها اختبار قبول.","verified":"2026-12-13"},{"slug":"gks-undergraduate","name":"منحة الحكومة الكورية GKS للبكالوريوس","name_en":"Global Korea Scholarship for Undergraduate Degrees (GKS-U)","provider":"الحكومة الكورية (NIIED)","country":"kr","city":"","levels":["bachelor"],"fields":["all"],"status":"closed","deadline":null,"status_note":"دورة 2027 قفلت — التالي سبتمبر 2027","summary":"منحة كورية كاملة للبكالوريوس، عن طريق السفارة الكورية أو الجامعة مباشرة.","coverage":"منحة كاملة: مصاريف الدراسة + إعانة شهرية + تذاكر طيران + تأمين + كورس لغة كوري سنة.","eligibility":"شهادة ثانوية (أو متوقع التخرج) بحد أقصى 25 سنة وقت التقديم، وصحة جيدة، ومعدل أكاديمي قوي. مسارين: عن طريق السفارة الكورية أو عن طريق الجامعة.","deadline_note":"دورة 2027: مسار السفارة كان من 15 لحد 30 سبتمبر 2026، ومسار الجامعة من سبتمبر لحد نوفمبر 2026 حسب كل جامعة، والنتيجة النهائية بحلول 7 يناير 2027. الدورة الجاية متوقعة سبتمبر 2027.","url":"https://www.studyinkorea.go.kr/en/plan/gksNoticeRead.do?bbsId=BBSMSTR_000000000461&nttId=4522","lang_short":"كوري/إنجليزي","lang":"سنة كورس كوري جوه المنحة، وبعدها الدراسة بالكوري في الغالب، وفيه برامج بالإنجليزي.","cert":"الثانوية مقبولة — دي من المنح القليلة اللي بتاخد خريج ثانوية على طول.","verified":"2026-12-13","deadline_kind":null},{"slug":"mext","name":"منحة الحكومة اليابانية MEXT","name_en":"MEXT Scholarship - Embassy Recommendation","provider":"وزارة التعليم اليابانية (عن طريق السفارة في القاهرة)","country":"jp","city":"","levels":["master","phd"],"fields":["all"],"status":"closed","deadline":null,"status_note":"دورة 2028 بتفتح حوالي أبريل-مايو 2027","summary":"منحة يابانية كاملة للدراسات العليا، والتقديم عن طريق السفارة اليابانية مش مباشرة.","coverage":"منحة كاملة: مصاريف الدراسة + إعانة شهرية + تذاكر طيران، بحسب نوع المنحة (باحث أو ماجستير أو دكتوراه).","eligibility":"بكالوريوس على الأقل للباحثين، ومحتاج خطة بحث ومعرفش تقدم مباشرة لوزارة التعليم اليابانية. التقديم للسفارة أو القنصلية اليابانية في بلدك، وكل بلد بيحدد مواعيده وشروطه.","deadline_note":"دورة 2027 (وصول أبريل أو سبتمبر/أكتوبر 2027) كانت التقديم فيها بين أبريل ومايو 2026، فعدّت. الصفحة الرسمية بتقول إن الاختيار الأول بيتم بين مايو ويوليو، والمواعيد بالظبط بتختلف من سفارة لسفارة. دورة 2028 متوقعة حوالي أبريل-مايو 2027 — تابع صفحة السفارة اليابانية في القاهرة.","url":"https://www.studyinjapan.go.jp/en/smap-stopj-applications-research.html","lang_short":"إنجليزي/ياباني","lang":"حسب البرنامج: ياباني أو إنجليزي، وبعض البرامج بتطلب ياباني.","cert":"بكالوريوس للباحثين والماجستير — مش لخريج ثانوية.","verified":"2026-12-13","deadline_kind":null},{"slug":"chevening","name":"منحة تشيفنينج البريطانية","name_en":"Chevening Scholarships","provider":"وزارة الخارجية البريطانية (FCDO)","country":"uk","city":"","levels":["master"],"fields":["all"],"status":"closed","deadline":null,"status_note":"مقفول دلوقتي — الدورة الجاية بتعلن على نفس الصفحة","summary":"منحة كاملة لماجستير سنة واحدة في بريطانيا، للقادة الصاعدين من الدول المشاركة.","coverage":"منحة كاملة: مصاريف الدراسة + إعانة شهرية + سفر + تأمين + بدلات.","eligibility":"من مواطني الدول المشاركة في البرنامج (القائمة على نفس الصفحة)، وبتختار الدولة عشان تشوف المنح المتاحة فيها. الاختيار على القيادة والقدرة على التأثير.","deadline_note":"كل الدول على الصفحة الرسمية ظاهرة «مقفول للتقديم» بتاريخ 13 ديسمبر 2026. الدورة الجاية بتعلن على نفس الصفحة، ومفيش تاريخ منشور لسه.","url":"https://www.chevening.org/apply/","lang_short":"إنجليزي","lang":"إنجليزي — الدراسة في بريطانيا.","cert":"بكالوريوس وخبرة عملية — مش لخريج ثانوية.","verified":"2026-12-13","deadline_kind":null},{"slug":"wlu-johnson","name":"منحة جونسون - جامعة واشنطن ولي","name_en":"The Johnson Scholarship - Washington and Lee University","provider":"جامعة واشنطن ولي (W&L) - فيرجينيا","country":"us","city":"ليكسينغتون، فيرجينيا","levels":["bachelor"],"fields":["all"],"status":"closed","deadline":null,"status_note":"دورة خريف 2027 قفلت 1 ديسمبر 2026","summary":"منحة تفوق كاملة في جامعة أمريكية صغيرة: الرسوم والسكن والأكل و10,000 دولار لمشروع صيفي، والطلبة الدوليين مؤهلين لها.","coverage":"الرسوم والرسوم الإدارية + السكن والأكل + 10,000 دولار لمشروع صيفي، بقيمة إجمالية أكتر من 89,000 دولار في السنة. لو عندك احتياج زيادة الجامعة بتزوده لتغطية كتب وسفر وتقنية.","eligibility":"طالب داخل أول سنة، والقرار على التفوق والقيادة والصدق. الطلبة الدوليين مؤهلين للمنح والمساعدات المالية في الجامعة. الطلب هو نفسه طلب كل منح التفوق، وبيتبعت مع ملف التقديم.","deadline_note":"ميعاد طلب منحة جونسون 1 ديسمبر، والورق الإضافي 15 ديسمبر. دورة خريف 2027 قفلت، والدورة الجاية 1 ديسمبر 2027.","url":"https://www.wlu.edu/admissions/the-johnson-scholarship","url2":{"label":"صفحة المتقدمين الدوليين","url":"https://www.wlu.edu/admissions/apply/for-international-applicants"},"lang_short":"إنجليزي","lang":"الدراسة بالإنجليزي.","cert":"شهادة ثانوية + تقديم Common Application مع مقال إضافي للمنحة.","verified":"2026-12-13","deadline_kind":null},{"slug":"rhodes","name":"منحة رودس - جامعة أكسفورد","name_en":"The Rhodes Scholarship","provider":"Rhodes Trust - جامعة أكسفورد","country":"uk","city":"أكسفورد","levels":["master","phd"],"fields":["all"],"status":"closed","deadline":null,"status_note":"مقفول — بيفتح 2027 للالتحاق 2028","summary":"منحة كاملة للدراسات العليا في أكسفورد، باختيار على التفوق والقيادة.","coverage":"منحة كاملة: مصاريف الدراسة + إعانة + سفر وتأمين، بحسب شروط المنحة.","eligibility":"دراسات عليا، ومن دول ومناطق محددة لكل منحة (المنح بتتوزع حسب الجنسية أو الإقامة). الاختيار على التفوق والقيادة والخدمة العامة.","deadline_note":"الصفحة الرسمية بتقول إن التقديم مقفول، وهيفتح تاني في 2027 للالتحاق بجامعة أكسفورد سنة 2028.","url":"https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/","lang_short":"إنجليزي","lang":"إنجليزي.","cert":"بكالوريوس (دراسات عليا).","verified":"2026-12-13","deadline_kind":null},{"slug":"fulbright-egypt","name":"منحة فولبرايت المصرية للماجستير","name_en":"Fulbright Egyptian Student Program - Master's Degree","provider":"هيئة فولبرايت في مصر","country":"us","city":"","levels":["master"],"fields":["all"],"status":"closed","deadline":null,"status_note":"دورة 2028/2029 بتفتح فبراير 2027","summary":"منحة كاملة لماجستير في أمريكا لحد سنتين، لكل التخصصات، للمصريين المقيمين في مصر.","coverage":"منحة كاملة: مصاريف الدراسة + إعانة معيشة + تأمين + سفر، لمدة سنتين كحد أقصى.","eligibility":"جنسية مصرية وإقامة في مصر من أول التقديم لحد السفر. بكالوريوس بتقدير جيد على الأقل في العلوم الإنسانية والاجتماعية، وجيد جدًا في العلوم. إنجليزي: TOEFL ITP 550 أو iBT 80 أو IELTS 6.5 أو Duolingo 105.","deadline_note":"دورة 2027/2028 مقفولة. الصفحة الرسمية بتقول إن التقديم لدورة 2028/2029 هيفتح في فبراير 2027.","url":"https://fulbright-egypt.org/program/student/","lang_short":"إنجليزي","lang":"إنجليزي — لازم درجة TOEFL أو IELTS أو Duolingo قبل التقديم.","cert":"بكالوريوس بتقدير جيد على الأقل — مش لخريج ثانوية.","verified":"2026-12-13","deadline_kind":null},{"slug":"toronto-pearson","name":"منحة ليستر بيرسون الدولية - جامعة تورونتو","name_en":"Lester B. Pearson International Scholarship - University of Toronto","provider":"جامعة تورونتو","country":"ca","city":"تورونتو","levels":["bachelor"],"fields":["all"],"status":"closed","deadline":null,"status_note":"دورة سبتمبر 2027 قفلت 6 نوفمبر 2026","summary":"أكبر منحة في جامعة تورونتو للطلبة الدوليين: 4 سنين كاملة، بس لازم مدرستك ترشحك.","coverage":"الرسوم الدراسية + الكتب + الرسوم الإدارية + سكن الجامعة كامل، لمدة 4 سنين. حوالي 37 طالب في السنة.","eligibility":"طالب دولي محتاج تصريح دراسة، في آخر سنة ثانوية 2026/2027 أو متخرج من يونيو 2026 على الأقل، وبيبدأ سبتمبر 2027. لازم ترشيح من مدرستك (طالب واحد لكل مدرسة في السنة)، وتقديم منفصل لجامعة تورونتو.","deadline_note":"دورة سبتمبر 2027: ترشيح المدرسة 9 أكتوبر 2026، والتقديم لجامعة تورونتو 16 أكتوبر 2026، وملف المنحة 6 نوفمبر 2026. التلاتة عدّوا، ومواعيد الدورة الجاية لسه مش منشورة.","url":"https://future.utoronto.ca/pearson-scholarships","lang_short":"إنجليزي","lang":"الدراسة بالإنجليزي.","cert":"شهادة ثانوية (آخر سنة)، والترشيح من المدرسة شرط أساسي.","verified":"2026-12-13","deadline_kind":null}];</script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
